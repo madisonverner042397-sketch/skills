@@ -305,15 +305,29 @@ This is the heart of the loop. You've run the test cases, the user has reviewed 
 
 This task is pretty important (we are trying to create billions a year in economic value here!) and your thinking time is not the blocker; take your time and really mull things over. I'd suggest writing a draft revision and then looking at it anew and making improvements. Really do your best to get into the head of the user and understand what they want and need.
 
+### Keep some test cases out of the editing
+
+The cases you read while improving the skill are the cases the skill will get good at, whether or not it gets better in general. So once you have more than a handful of test cases (around 6 or more), hold some back:
+
+- **Working set:** the cases whose outputs and transcripts you and the user read, and that improvements are based on.
+- **Held-out set:** about a third of the cases, picked at random up front and fixed for the whole loop. Run them every iteration, but only look at their pass/fail and benchmark numbers, never their transcripts or outputs, and don't let their content shape any edit. They are only used to decide whether to keep an iteration and to report the result.
+
+With fewer cases than that, say so to the user and treat the results as directional rather than proof.
+
+**Keep an iteration only if it is strictly better.** Compare it with the best version so far on the held-out set: keep it if its pass rate is higher and the working set did not get worse. A tie, or a gain of a single assertion on a small set, is not enough — revert to the previous best and try a different angle. If the user overrides this because they prefer the new outputs, record that it was their call.
+
+**Say what a round costs before you start.** Each iteration runs every test case twice (with skill and baseline), so it is 2 × (number of test cases) runs, plus grading. For example, 9 cases is 18 runs per iteration, or 54 for three iterations. Use the timing data from Step 3 to turn that into minutes, and tell the user both numbers.
+
 ### The iteration loop
 
 After improving the skill:
 
 1. Apply your improvements to the skill
-2. Rerun all test cases into a new `iteration-<N+1>/` directory, including baseline runs. If you're creating a new skill, the baseline is always `without_skill` (no skill) — that stays the same across iterations. If you're improving an existing skill, use your judgment on what makes sense as the baseline: the original version the user came in with, or the previous iteration.
+2. Rerun all test cases (working and held-out) into a new `iteration-<N+1>/` directory, including baseline runs. If you're creating a new skill, the baseline is always `without_skill` (no skill) — that stays the same across iterations. If you're improving an existing skill, use your judgment on what makes sense as the baseline: the original version the user came in with, or the previous iteration.
 3. Launch the reviewer with `--previous-workspace` pointing at the previous iteration
 4. Wait for the user to review and tell you they're done
-5. Read the new feedback, improve again, repeat
+5. Check the held-out results: keep the new version only if it is strictly better (see above); otherwise go back to the previous best
+6. Read the new feedback on the working set, improve again, repeat
 
 Keep going until:
 - The user says they're happy
@@ -391,7 +405,9 @@ Use the model ID from your system prompt (the one powering the current session) 
 
 While it runs, periodically tail the output to give the user updates on which iteration it's on and what the scores look like.
 
-This handles the full optimization loop automatically. It splits the eval set into 60% train and 40% held-out test, evaluates the current description (running each query 3 times to get a reliable trigger rate), then calls Claude to propose improvements based on what failed. It re-evaluates each new description on both train and test, iterating up to 5 times. When it's done, it opens an HTML report in the browser showing the results per iteration and returns JSON with `best_description` — selected by test score rather than train score to avoid overfitting.
+This handles the full optimization loop automatically. It splits the eval set into 60% train and 40% held-out test, evaluates the current description (running each query 3 times to get a reliable trigger rate), then calls Claude to propose improvements based on what failed. It re-evaluates each new description on both train and test, iterating up to 5 times. When it's done, it opens an HTML report in the browser showing the results per iteration and returns JSON with `best_description` — selected by test score rather than train score to avoid overfitting. A new description only replaces the current best if it passes more test queries (by `--min-margin`, default 1) without losing train queries; a tie keeps the earlier description, so the original stays unless something actually beats it. With 20 queries the test set is only about 8, so a one-query gain can be luck: if the user cares about a small difference, raise `--min-margin` to 2 or grow the eval set rather than trusting it.
+
+Expect about (queries × runs per query) trigger checks per iteration — 20 × 3 = 60 with the defaults, so up to 300 for 5 iterations, plus one improvement call per iteration. Tell the user that number before starting.
 
 ### How skill triggering works
 

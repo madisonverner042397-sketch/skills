@@ -44,6 +44,27 @@ def split_eval_set(eval_set: list[dict], holdout: float, seed: int = 42) -> tupl
     return train_set, test_set
 
 
+def select_best(history: list[dict], use_test: bool, min_margin: int = 1) -> dict:
+    """Return the iteration to keep, accepting only strict improvements.
+
+    The first iteration (the starting description) is the incumbent. A later
+    iteration replaces it only if its score beats the incumbent's by at least
+    min_margin passed queries, and, when scoring on test, its train score is not
+    lower than the incumbent's. Ties never replace the incumbent.
+    """
+    if min_margin < 1:
+        raise ValueError("min_margin must be at least 1 so that ties are rejected")
+    score_key = "test_passed" if use_test else "train_passed"
+    best = history[0]
+    for h in history[1:]:
+        if (h[score_key] or 0) < (best[score_key] or 0) + min_margin:
+            continue
+        if use_test and h["train_passed"] < best["train_passed"]:
+            continue
+        best = h
+    return best
+
+
 def run_loop(
     eval_set: list[dict],
     skill_path: Path,
@@ -56,6 +77,7 @@ def run_loop(
     holdout: float,
     model: str,
     verbose: bool,
+    min_margin: int = 1,
     live_report_path: Path | None = None,
     log_dir: Path | None = None,
 ) -> dict:
@@ -213,12 +235,14 @@ def run_loop(
 
         current_description = new_description
 
-    # Find the best iteration by TEST score (or train if no test set)
+    # Pick the winner by TEST score (or train if no test set). A later
+    # description replaces the current best only on a strict improvement of at
+    # least min_margin; ties keep the earlier one, so the starting description
+    # wins unless something beats it.
+    best = select_best(history, use_test=bool(test_set), min_margin=min_margin)
     if test_set:
-        best = max(history, key=lambda h: h["test_passed"] or 0)
         best_score = f"{best['test_passed']}/{best['test_total']}"
     else:
-        best = max(history, key=lambda h: h["train_passed"])
         best_score = f"{best['train_passed']}/{best['train_total']}"
 
     if verbose:
@@ -235,6 +259,7 @@ def run_loop(
         "final_description": current_description,
         "iterations_run": len(history),
         "holdout": holdout,
+        "min_margin": min_margin,
         "train_size": len(train_set),
         "test_size": len(test_set),
         "history": history,
@@ -252,6 +277,7 @@ def main():
     parser.add_argument("--runs-per-query", type=int, default=3, help="Number of runs per query")
     parser.add_argument("--trigger-threshold", type=float, default=0.5, help="Trigger rate threshold")
     parser.add_argument("--holdout", type=float, default=0.4, help="Fraction of eval set to hold out for testing (0 to disable)")
+    parser.add_argument("--min-margin", type=int, default=1, help="Passed queries a new description must gain over the current best to replace it (1 = strictly better; ties keep the current best)")
     parser.add_argument("--model", required=True, help="Model for improvement")
     parser.add_argument("--verbose", action="store_true", help="Print progress to stderr")
     parser.add_argument("--report", default="auto", help="Generate HTML report at this path (default: 'auto' for temp file, 'none' to disable)")
@@ -302,6 +328,7 @@ def main():
         holdout=args.holdout,
         model=args.model,
         verbose=args.verbose,
+        min_margin=args.min_margin,
         live_report_path=live_report_path,
         log_dir=log_dir,
     )

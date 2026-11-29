@@ -274,6 +274,12 @@ model families were each model-specific, and one newer model's failure mode was 
 prompt-addressable at all. Hillclimbing the prompt before the model is frozen wastes
 the climb. Run the loop per the hillclimb guide, with the cost-specific rules below.
 
+Prompt edits must stay general. A cut that only works because the prompt now names
+specific eval cases, pastes their expected answers, or special-cases their inputs is
+not a cost saving - it is a memorized test, and it will cost more (or fail) on the
+first real request. Describe the behavior you want, not the content of any case, and
+never let held-out case content inform an edit.
+
 Do not assume the prompt is where the cost lives. The Step 1 audit tells you what is
 *wrong* with a prompt; only measurement tells you what the wrongness *costs*. In one
 measured case a dated opener full of turn-inflating ritual (forced plan files,
