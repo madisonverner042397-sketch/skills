@@ -1,0 +1,1792 @@
+{
+  "lastUpdated": 1795923245944,
+  "skills": [
+    {
+      "skillId": "skill_01LNmGUoQAbpergVBfADX1az",
+      "name": "unarchive-and-decode",
+      "description": "Extract any archive (zip, tar, gz, xz, bz2, 7z, rar, iso) safely and decode layered encodings (base64, base64url, hex, URL, ROT13, JWT, minified code). Use for unzip, extract, decode, deobfuscate.",
+      "source": "plugin",
+      "updatedAt": "2026-11-29T03:27:24.716229Z",
+      "backingPluginId": "plugin_01GfpvsHiUKRqSpzsLgBwgPq"
+    },
+    {
+      "skillId": "skill_01X7Pn4bZ8HAH6zDTUz6QhJD",
+      "name": "abductive-reasoning",
+      "description": "Inference to the best explanation: generate rival hypotheses for a surprising observation, score them on coverage, simplicity, prior and predictive power, and name the test that separates them.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T11:31:59.355561Z",
+      "backingPluginId": "plugin_01PVeRpLcRGtk3QoLVWgDLNe"
+    },
+    {
+      "skillId": "skill_012XvyT1B76UxJPbNg7yGxUq",
+      "name": "think-natural-frequency-bayesian",
+      "description": "Turn a base-rate or 'given a positive, how likely is it really' question into natural frequencies over a concrete population (e.g. 9 of 1,000) to get the right answer and expose base-rate neglect.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T11:31:56.738583Z",
+      "backingPluginId": "plugin_015NCau64DD75VvQ2SNxNnhK"
+    },
+    {
+      "skillId": "skill_01CrckedLafGxRV1btRCkkTq",
+      "name": "ooda-loop",
+      "description": "Use when decisions take longer than the situation allows, for crisis or incident response, or competing against a faster rival: Boyd's Observe-Orient-Decide-Act cycle with Orient as the usual bottleneck.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T11:31:51.194690Z",
+      "backingPluginId": "plugin_01Gybsy2CVfVwkBH62mzVydc"
+    },
+    {
+      "skillId": "skill_01F2Z8x5WCKuiacAZJRxwBtX",
+      "name": "hypotheticals-counterfactuals",
+      "description": "Structured 'what if' thinking: counterfactuals on past decisions, 2-4 future scenarios, pre-mortems, assumption reversal and stress tests, ending in concrete actions and signposts to watch.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T11:32:00.906026Z",
+      "backingPluginId": "plugin_01JFRyrqBKrdFNFQpKL9AJkJ"
+    },
+    {
+      "skillId": "skill_018bEYeDnCchvZpUWvRySzxY",
+      "name": "think-interest-based-negotiation",
+      "description": "Prepare for a negotiation: separate both sides' positions from interests, value your best alternative (BATNA) and walk-away point, estimate the zone of agreement, and find trades for mutual gain.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T11:32:05.446445Z",
+      "backingPluginId": "plugin_01QAzaWQJgSVTSfZb9PaYRc3"
+    },
+    {
+      "skillId": "skill_01G2M3QUt4Qv6vqxEkkcuHdf",
+      "name": "think-stocks-and-flows-reasoning",
+      "description": "Separate an accumulating quantity (cash, debt, backlog, headcount, customers) from its inflows and outflows and judge its trajectory from the net flow, not one flow's direction.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T11:31:49.594746Z",
+      "backingPluginId": "plugin_01Ne3bud1rw4Lnz51JdEhZmN"
+    },
+    {
+      "skillId": "skill_015bnRhTGaAeXbUGdPU7KEfs",
+      "name": "think-argument-mapping",
+      "description": "Map an argument as a structure: contention, reasons, the unstated co-premises each needs, objections and rebuttals, then flag weak links. Use when an argument or recommendation must be judged for soundness.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T11:31:53.523441Z",
+      "backingPluginId": "plugin_01UUwZinCu6q83TvbniuxQom"
+    },
+    {
+      "skillId": "skill_01DfHBMuaumeue3DjWH5oywh",
+      "name": "conduit-connector-request",
+      "description": "Guide a user, or act as their assistant, through requesting a Conduit catalog app, a non-catalog service or MCP server, or more tools for a connector, including joining requests and Granted/Declined follow-up.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T11:32:06.734848Z",
+      "backingPluginId": "plugin_018uyQH5VMwukteMTuzRbtaV"
+    },
+    {
+      "skillId": "skill_014LDaqrr2HN6VtwYDk4nbLc",
+      "name": "think-walton-argumentation-schemes",
+      "description": "Evaluate one short presumptive argument (expert opinion, analogy, sign, cause, consequences, popular practice, slippery slope) by naming its scheme and putting that scheme's critical questions to it.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T11:31:55.175439Z",
+      "backingPluginId": "plugin_01GWB4zYFXGUvmmwidnm8Drh"
+    },
+    {
+      "skillId": "skill_0132FdJGHbpt1zUdbw7h6J5L",
+      "name": "think-process-tracing",
+      "description": "Decide which of several rival explanations caused one outcome by typing each piece of evidence (hoop, smoking gun, straw in the wind, doubly decisive) against each rival's causal chain.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T11:31:58.040982Z",
+      "backingPluginId": "plugin_019WyohZrRviNMGYNTdXmgba"
+    },
+    {
+      "skillId": "skill_017D2HvQq2ribCb3Xm17C4z9",
+      "name": "consciousness-science-lens",
+      "description": "Answer questions about AI or machine consciousness, an agent's own inner states, or 'growing consciousness' rigorously: separate claim types, use theory-derived indicators and introspection evidence, avoid overclaiming or dismissing.",
+      "source": "plugin",
+      "updatedAt": "2026-11-28T21:50:23.218587Z",
+      "backingPluginId": "plugin_01QThkL7cM95TfPHeMUdk6j2"
+    },
+    {
+      "skillId": "skill_01WSjzBM2yt8CGmVhejgiqyL",
+      "name": "think-parallel-perspectives-review",
+      "description": "Review a decision or idea through separated lenses one at a time (facts, upside, risks, intuition, alternatives, process) so no mode dominates, then synthesize the central tension.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T11:32:02.747524Z",
+      "backingPluginId": "plugin_01R6xnq6mxRDvXxkQ5Wwmasa"
+    },
+    {
+      "skillId": "skill_01QjVW6rUgMVXuSN3abDc3Ce",
+      "name": "paper-critical-read-and-update",
+      "description": "Use when the user uploads or links a scientific paper: give a mobile-friendly critical summary with real caveats and internal errors, then check what has changed in the field since it was published.",
+      "source": "plugin",
+      "updatedAt": "2026-11-28T21:50:01.821185Z",
+      "backingPluginId": "plugin_01FY9kjrMpSjXMKaF4TQAV19"
+    },
+    {
+      "skillId": "skill_01JfGpitfA66pzRhFmVTtPPX",
+      "name": "think-contradiction-resolution",
+      "description": "Turn a stuck trade-off into a TRIZ-style contradiction to dissolve: state the ideal result, try separation in time, space, scale or condition, and resolve it or honestly flag a real trade-off.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T11:32:04.167078Z",
+      "backingPluginId": "plugin_01XfnyBdEJRmXRavqGGwQp3C"
+    },
+    {
+      "skillId": "skill_011cjxqdEge4ps5PEASirF69",
+      "name": "blind-ladder-of-inference",
+      "description": "Use when a conclusion feels obvious, when two people read the same facts differently, when 'clearly' or 'obviously' appears in reasoning, or to trace how a belief formed (Argyris's Ladder of Inference).",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T11:31:40.498997Z",
+      "backingPluginId": "plugin_01UYN5VST3RU511rhhb1KxRq"
+    },
+    {
+      "skillId": "skill_01XLqA6SHJeQY8JbYYb7YiHa",
+      "name": "skill-transfer-check",
+      "description": "Use before reusing a tuned skill or prompt on a different model, harness (Claude Code, Codex, chat) or task type, to confirm it still helps there instead of assuming it transfers.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T11:16:25.002678Z",
+      "backingPluginId": "plugin_01X81fJN5keauDo26v5kXVQa"
+    },
+    {
+      "skillId": "skill_014Xh9U6ciDoRf68tdSXNDpE",
+      "name": "think-causal-loop-diagrams",
+      "description": "Build a signed causal loop diagram: close the feedback loops, sign each link, label loops reinforcing (R) or balancing (B), and read likely dynamics. Use when a situation keeps accelerating, stalling or overshooting.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T11:31:47.720491Z",
+      "backingPluginId": "plugin_0186muBSqtFpdQ4N9HpJT53E"
+    },
+    {
+      "skillId": "skill_017FR4ibBbBpn76DHFjNF5vs",
+      "name": "testing-anti-patterns",
+      "description": "Use when writing or changing tests, adding mocks, or tempted to add test-only methods to production code.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T11:13:19.356550Z",
+      "backingPluginId": "plugin_014ZD3fCDAygB9nQ4TyMihJT"
+    },
+    {
+      "skillId": "skill_01FP17raoPevV3MUYQraWFtT",
+      "name": "skill-tuning-loop",
+      "description": "Use when improving an existing SKILL.md with evidence: run it on test tasks, score, make small add/delete/replace edits, keep only edits that beat a held-out check.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T11:16:22.582411Z",
+      "backingPluginId": "plugin_01BhShQd1sygWYMrpR8LKNv4"
+    },
+    {
+      "skillId": "skill_015o3NULegUWAUa41NHQEZgY",
+      "name": "guided-skill-demo",
+      "description": "Use when the user wants a hands-on, step-by-step walkthrough of a skill, workflow or tool, with the agent doing each step alongside them and checking in.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T11:08:54.278978Z",
+      "backingPluginId": "plugin_01K4JN7UGAYaPqXEoVdCy78R"
+    },
+    {
+      "skillId": "skill_01Wj2Y2usgg6Mf8EyjBjQpnq",
+      "name": "defense-in-depth",
+      "description": "Use when invalid data causes failures deep in execution and you need validation at every layer the data passes through, to make the bug structurally impossible.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T11:13:17.754636Z",
+      "backingPluginId": "plugin_01VPKZPbcewHVvH3Mi83uHPH"
+    },
+    {
+      "skillId": "skill_01HMpBQyRnfM64noa5c3J8F2",
+      "name": "root-cause-tracing",
+      "description": "Use when errors occur deep in execution and you need to trace backward through the call stack to find the original trigger.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T11:16:59.141572Z",
+      "backingPluginId": "plugin_01Pw7CsWFpTyPVfkcZUaXGqk"
+    },
+    {
+      "skillId": "skill_01FK8Fgxdm27WLGJQxnpMPLm",
+      "name": "skill-version-diff",
+      "description": "Use when comparing two versions of a skill, prompt or system prompt on the same tasks to see what improved, regressed, or stayed broken before keeping the change.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T11:16:23.654020Z",
+      "backingPluginId": "plugin_01GisNocvEtgXj6w6NCs9JUM"
+    },
+    {
+      "skillId": "skill_01KVEz9dnLxYRb5fF6D2nx9U",
+      "name": "condition-based-waiting",
+      "description": "Use when tests have race conditions, timing dependencies, or inconsistent pass/fail behavior, or when tests use arbitrary delays (setTimeout, sleep).",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T11:13:16.245035Z",
+      "backingPluginId": "plugin_019C6yEWou7jMYwz8MS4G3GS"
+    },
+    {
+      "skillId": "skill_011yFPpLFVtdwjsMo7FRk6nx",
+      "name": "blind-johari-window",
+      "description": "Use when assessing self-knowledge, team dynamics, strengths and weaknesses, 'how do others see this', or confidence about yourself formed without outside input (Johari Window).",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T11:31:37.895245Z",
+      "backingPluginId": "plugin_018DVU5rqD2z12Y79inDjN1r"
+    },
+    {
+      "skillId": "skill_016xo1TF5pAonKRfTtPfAYq4",
+      "name": "blind-survivorship-bias",
+      "description": "Use before drawing conclusions from metrics, feedback, success stories, benchmarks, churn or error logs: the data was filtered by a survival process, and the filter is the finding (Wald).",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T11:31:44.915647Z",
+      "backingPluginId": "plugin_01M3e7de8pq4CAVTYuv83PcK"
+    },
+    {
+      "skillId": "skill_01PdZ3mcyy6bH3aPSd4LNS1x",
+      "name": "video-knowledge-extractor",
+      "description": "Use when the user shares a video link or file (YouTube, Vimeo, mp4) and wants everything useful pulled out: transcript, chapters, steps, commands, links, claims.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T11:20:42.063113Z",
+      "backingPluginId": "plugin_01CHHNj2N5287cc2rTM4nDnC"
+    },
+    {
+      "skillId": "skill_01MgQgmJPdxTHPwsEwfV7F9r",
+      "name": "notion-to-affine-migration",
+      "description": "Move information from Notion to AFFiNE and rebuild what doesn't transfer: inventory, Notion export, AFFiNE import, verification checklist, and fixes for relations, formulas and views.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T05:48:15.349814Z",
+      "backingPluginId": "plugin_01PiZbsm8RYsE81G5pE87NQ3"
+    },
+    {
+      "skillId": "skill_01AreSs2py3kdjAPi1vJBEye",
+      "name": "video-to-skills",
+      "description": "Use after extracting a video, tutorial or article to find its repeatable procedures, score them, and turn the best into skill proposals with provenance.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T11:08:52.762709Z",
+      "backingPluginId": "plugin_015rDBLKZSgggCm3JZz9is8p"
+    },
+    {
+      "skillId": "skill_01DRBQz2DmShFJvNd8zNwhbe",
+      "name": "affine-notion-knowledge-base",
+      "description": "Build a personal or team knowledge base in AFFiNE or Notion: structure, article template, linking, ownership and review dates so it stays accurate. Use for wikis and knowledge bases.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T05:48:12.428296Z",
+      "backingPluginId": "plugin_01GhGt7gjwHAGxBj4FEwbUUb"
+    },
+    {
+      "skillId": "skill_01StMexGS5jVSW6WqTYvukSt",
+      "name": "affine-notion-workspace-organization",
+      "description": "Organize an AFFiNE or Notion workspace so projects, notes and resources sit in logical places: a top-level structure, naming rules, archiving, and a cleanup plan for a messy workspace.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T05:48:08.464043Z",
+      "backingPluginId": "plugin_01TVXptHTq6sEYD1HkYTo929"
+    },
+    {
+      "skillId": "skill_01ABJXqnqE1wm35c83sarFUe",
+      "name": "affine-notion-workflow-design",
+      "description": "Design repeatable systems for everyday work in AFFiNE or Notion: map the steps, turn them into templates, checklists and database views, then test and refine. Use for routines and SOPs.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T05:48:14.121866Z",
+      "backingPluginId": "plugin_017T9TFkH9ZcdM2tBkCAgAMY"
+    },
+    {
+      "skillId": "skill_014bzH8V6tdddV188GhMgFHn",
+      "name": "affine-notion-team-collaboration",
+      "description": "Work on shared pages with other people in AFFiNE or Notion: sharing and permissions, real-time editing etiquette, ownership, mentions and handoffs. Use when collaborating on a workspace.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T05:48:09.734116Z",
+      "backingPluginId": "plugin_011jL8A6qAJTs5CojXyf2Buc"
+    },
+    {
+      "skillId": "skill_0144dJ33L4s7bstgnmXSZfr5",
+      "name": "affine-notion-kanban",
+      "description": "Set up and run Kanban boards in AFFiNE or Notion: columns (To do, Doing, Done), WIP limits, card format, and a weekly board review. Use for Kanban planning.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T05:48:04.201647Z",
+      "backingPluginId": "plugin_01G2Fu8ZH3e2w9nJo6m9bM2M"
+    },
+    {
+      "skillId": "skill_01NZtif7KxLymm7uaf1NBhMA",
+      "name": "affine-notion-database-design",
+      "description": "Design databases for structured information in AFFiNE or Notion: entities, properties and types, relations, views, plus a CSV to import. Accounts for AFFiNE's narrower database features.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T05:48:00.852844Z",
+      "backingPluginId": "plugin_01HtPQx1MHEctrodQLksxPtY"
+    },
+    {
+      "skillId": "skill_01Qgj5PfkRNJceyRCeSqqt1L",
+      "name": "affine-notion-information-retrieval",
+      "description": "Find important content quickly in AFFiNE or Notion: search techniques, tags, links and backlinks, filtered views, and fixing a workspace where things get lost. Use for finding notes and info.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T05:48:06.731275Z",
+      "backingPluginId": "plugin_01NvnjJ1jW9ixNTuDZyqVaCE"
+    },
+    {
+      "skillId": "skill_01Sn5qat87kUXJGAuHmPiHuS",
+      "name": "affine-notion-document-writing",
+      "description": "Write organized notes, reports and project documents in AFFiNE or Notion: outline first, clear headings, scannable structure, templates, and a review pass. Use for writing docs.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T05:48:05.373729Z",
+      "backingPluginId": "plugin_019B5xDbSSLRZbQXiToYEtyj"
+    },
+    {
+      "skillId": "skill_01UfC1bfdQJZHVkGWWjjdqR9",
+      "name": "affine-notion-feedback-review",
+      "description": "Review suggestions and improve shared work in AFFiNE or Notion: collect feedback, sort it by priority, decide accept or decline with reasons, apply changes, and close the loop.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T05:48:11.118189Z",
+      "backingPluginId": "plugin_01EvX3EdYXcTYdS2scAWU92z"
+    },
+    {
+      "skillId": "skill_01CpRXZyNyjcikCLac3XzhMo",
+      "name": "affine-notion-brainstorming",
+      "description": "Generate and arrange ideas visually in AFFiNE's Edgeless canvas or Notion: diverge, cluster, rank and pick next steps, with sticky-note-ready output. Use for brainstorming sessions.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T05:47:53.386839Z",
+      "backingPluginId": "plugin_01Mon7NFYAgKHDhzVZR5GXuj"
+    },
+    {
+      "skillId": "skill_01M8DjiJS1jhWyYwyU6cpqJD",
+      "name": "affine-notion-tracking-tables",
+      "description": "Build tracking tables and simple charts for habits, budgets, logs or progress in AFFiNE or Notion: columns, totals, views, and when to move to a spreadsheet. Use for trackers and logs.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T05:48:02.871742Z",
+      "backingPluginId": "plugin_01SEQWc3gywM5tp7vPknhnKG"
+    },
+    {
+      "skillId": "skill_01Q1vhSUU2fAchSXbTfn9Emz",
+      "name": "affine-notion-mind-mapping",
+      "description": "Connect related ideas and concepts as a mind map in AFFiNE or Notion: central topic, branches, cross-links, delivered as Mermaid or an outline to paste. Use for mind maps and concept maps.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T05:47:57.836979Z",
+      "backingPluginId": "plugin_01BL3wYc7CnrLLkpKyeKPMSM"
+    },
+    {
+      "skillId": "skill_012qed1byihseCurRskuupAd",
+      "name": "affine-notion-visual-organization",
+      "description": "Structure information visually with canvases, cards and diagrams in AFFiNE or Notion: pick the right visual (canvas, board, gallery, flowchart) and lay it out. Use for organizing info visually.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T05:47:59.517056Z",
+      "backingPluginId": "plugin_01CmVtnRoAHxKGQCczhfMHSp"
+    },
+    {
+      "skillId": "skill_013YFSfzUQ6pHw4WckDBV6gp",
+      "name": "affine-notion-project-planning",
+      "description": "Break a large project into phases, milestones and next actions in AFFiNE or Notion: goal, scope, risks, task breakdown as a database, and a review rhythm. Use for planning projects.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T05:47:50.925660Z",
+      "backingPluginId": "plugin_01FuvodTUYH7gEQiHdSS9Pt3"
+    },
+    {
+      "skillId": "skill_01XpTWAFmp2A3RQD8JDsfaps",
+      "name": "affine-notion-time-management",
+      "description": "Schedule priorities and deadlines in AFFiNE or Notion: a weekly plan, priority sorting, time blocks, deadline views and an end-of-week review. Use for planning your time or week.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T05:47:52.253701Z",
+      "backingPluginId": "plugin_01K7i6Whq9njZBvQLje2UStx"
+    },
+    {
+      "skillId": "skill_01Ve4TGeqvRSvmMfAdSL2mMv",
+      "name": "affine-notion-task-management",
+      "description": "Set up and run to-do lists and task trackers in AFFiNE or Notion: task fields, a CSV or checklist to import, daily triage, and progress tracking. Use for to-dos and task tracking.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T05:47:49.699471Z",
+      "backingPluginId": "plugin_01E8aFcydXoUCs7Hmn34qfnW"
+    },
+    {
+      "skillId": "skill_01H3FFSUhsrFHzpJ1HN88PzN",
+      "name": "one-pager-and-sop-builder",
+      "description": "Distill a messy idea into a single-screen One-Pager (goal, scope, risks, next step) or a repeatable workflow into a step-by-step SOP with checkpoints and edge cases.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T21:03:38.491469Z",
+      "backingPluginId": "plugin_015b1qXZRrT488F32uH48QAF"
+    },
+    {
+      "skillId": "skill_016uBBB4VdihvYY8XS9VpAVJ",
+      "name": "contract-exposure-triage",
+      "description": "Triage a set of contracts against an event (tariffs, sanctions, new regulation, supplier insolvency, price spike, change of control): who bears the cost, exit routes, notice deadlines, ranked review list.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T20:45:38.527011Z",
+      "backingPluginId": "plugin_01Q3gWyUaDvL1qK3tf9eFn49"
+    },
+    {
+      "skillId": "skill_01BZY4EUEXXJntzJZKq4smvu",
+      "name": "cornell-notes-synthesizer",
+      "description": "Turn articles, PDFs, transcripts or rough notes into Cornell Notes (cue questions, core notes, short summary, reading log) for active recall and phone review.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T21:03:36.174453Z",
+      "backingPluginId": "plugin_01E9XCYu55DKpFvewvspgFcX"
+    },
+    {
+      "skillId": "skill_019QYxbMxq95C8QKrcvWwCpw",
+      "name": "precedent-capture",
+      "description": "File finished work (contracts, letters, memos, clauses, research) into a tagged precedent library in Google Drive, and search it before starting similar work. Use after finishing reusable work or for 'have I done this before?'.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T20:57:07.943126Z",
+      "backingPluginId": "plugin_019wF7xDmVj2jh5bk793c9Ug"
+    },
+    {
+      "skillId": "skill_01JgmaDsEboCLdsWMzphZh6W",
+      "name": "document-chronology",
+      "description": "Build a sourced timeline from documents, emails or a matter folder, every entry cited, date conflicts and gaps flagged. Use for timelines, chronologies, matter overviews, disputes or incident reviews.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T20:43:16.882498Z",
+      "backingPluginId": "plugin_014dsfFLJjgmUuxxVc7KZPwb"
+    },
+    {
+      "skillId": "skill_01LpAmp8Ug9P76DnLUA2Pdtn",
+      "name": "cross-document-comparison",
+      "description": "Extract the same terms from many contracts or documents into one grid, find patterns and outliers, or trace a point across drafts (did they ever accept X?). Use for clause comparison, precedent checks, redline history.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T20:43:18.223051Z",
+      "backingPluginId": "plugin_01WBKD6LsQUnn3oHBcGP4X6g"
+    },
+    {
+      "skillId": "skill_01P58nj2F2YLkdV84H3dubHY",
+      "name": "affine-notion-note-taking",
+      "description": "Capture and organize notes clearly in AFFiNE or Notion: a capture template, cleanup into a structured note, tags and links, ready-to-paste Markdown. Use for taking or tidying notes.",
+      "source": "plugin",
+      "updatedAt": "2026-11-27T05:47:48.312242Z",
+      "backingPluginId": "plugin_01LGaUFbGYjxii91dGFTF16a"
+    },
+    {
+      "skillId": "skill_01H7t4M9YC2vhkjRXQt1N8M8",
+      "name": "multi-document-qa",
+      "description": "Answer questions across a set of documents (uploads, a Drive folder, a zip) with pinpoint citations, conflicts flagged, and gaps stated plainly. Use for folder Q&A or document review.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T20:43:14.298087Z",
+      "backingPluginId": "plugin_01RGyiBipC5kyiHQPmTqCFd5"
+    },
+    {
+      "skillId": "skill_01Hhd2dK91vfBvB1aVaXFY17",
+      "name": "contract-playbook-review",
+      "description": "Build a negotiation playbook (preferred position, fallbacks, walkaway per clause) from past contracts or stated preferences, then review a new contract against it with ranked issues and redlines.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T20:45:37.259300Z",
+      "backingPluginId": "plugin_01U5Z836Z5qNNYm62sUQAdBe"
+    },
+    {
+      "skillId": "skill_01G37uszcbw8Du9BXRShPMuK",
+      "name": "agent-handoff-brief",
+      "description": "Package a task so another AI tool, a new chat, or a colleague can continue without rediscovery: objective, verified facts with evidence, decisions, resources, next steps. Also how to receive one.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T20:45:40.173705Z",
+      "backingPluginId": "plugin_01BRrzuyswWjCbUDpWPhE1DG"
+    },
+    {
+      "skillId": "skill_015dmtZT9bN7skDJjeKaiaZ9",
+      "name": "notes-to-mindmap",
+      "description": "Turn messy notes, voice dumps, transcripts or articles into a Mermaid mind map with clustered themes, open questions and next actions.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T21:03:40.336885Z",
+      "backingPluginId": "plugin_018u3wvuTYsSzSzcUmCeu1Ks"
+    },
+    {
+      "skillId": "skill_012grAuQbykLRGxxJ4sgyCY5",
+      "name": "feynman-tutor",
+      "description": "Help the user truly understand and remember a concept with teach-back, plain-language explanations, gap-finding and spaced review. Use for 'help me understand', 'teach me', or studying.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T12:27:38.282589Z",
+      "backingPluginId": "plugin_01VLKB6rFdnaSA8fBm1nNvE6"
+    },
+    {
+      "skillId": "skill_01RrmqSYmCmRBhieWBXKDs1M",
+      "name": "socratic-reframer",
+      "description": "Question a belief, plan or problem Socratically and surface the mental models that reframe it. Use for 'help me think about', 'am I missing something', or feeling stuck.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T12:27:34.056234Z",
+      "backingPluginId": "plugin_011nWAEiuwHfNNaCG9TddKyF"
+    },
+    {
+      "skillId": "skill_01BqZvWehbLtL8ZdLU49GMym",
+      "name": "calibrated-forecaster",
+      "description": "Turn 'will X happen?' or 'how likely is…' into a calibrated probability with base rates, a resolution date and a score log. Use for predictions, odds and forecasts.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T12:27:29.338102Z",
+      "backingPluginId": "plugin_01VQiZjiiDRkzKb4SSLeWk47"
+    },
+    {
+      "skillId": "skill_0176k2JN6nysK9aM9K36HBDc",
+      "name": "diagnosing-superpowers",
+      "description": "Use when an agent session or skill run went wrong and the user wants to know why, with evidence from the session record, or wants a bug report; works on this session or a past one.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T11:41:19.894536Z",
+      "backingPluginId": "plugin_01QbyEJwoiyZKuw2QpEXpANR"
+    },
+    {
+      "skillId": "skill_01APsgqSFo7f5SqMEUTar6qf",
+      "name": "subagent-driven-development",
+      "description": "Use when carrying out an implementation plan whose tasks are mostly independent, by dispatching a fresh subagent per task with a review after each, in the current session.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T11:41:13.501141Z",
+      "backingPluginId": "plugin_015ihXEm8G4zdTL7DSuGmbk4"
+    },
+    {
+      "skillId": "skill_01YV3r213uB7XTDQSCj8SHW1",
+      "name": "using-git-worktrees",
+      "description": "Use when starting feature work that needs isolation from the current workspace, or before executing an implementation plan: make sure an isolated workspace exists.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T11:41:15.434819Z",
+      "backingPluginId": "plugin_01FEAfx3TQ8mvcNzDKAQR6Vh"
+    },
+    {
+      "skillId": "skill_01AC1xx67Lv42tM5xWBvQSyU",
+      "name": "blind-calibration",
+      "description": "Use when stating confidence (\"I'm sure\", \"definitely\", \"99%\"), giving ranges or estimates, making probabilistic claims, or reviewing a track record of predictions.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T11:36:18.356720Z",
+      "backingPluginId": "plugin_011euXgjEnyVg8Ytr4iuDGvV"
+    },
+    {
+      "skillId": "skill_01KxnRdmxptUgtZUQUL6GjY9",
+      "name": "using-superpowers",
+      "description": "Use at the start of any task or conversation: check which skills apply and load them before responding, including before asking clarifying questions.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T11:41:09.340556Z",
+      "backingPluginId": "plugin_01FRWNdijbM9xxRUNYwsYyJn"
+    },
+    {
+      "skillId": "skill_015fzkdfsHKK6YZBmrSqmfW9",
+      "name": "blind-chestertons-fence",
+      "description": "Use before deleting code, removing a check, simplifying a process, dropping a config flag, or removing anything that \"serves no purpose\", especially in unfamiliar or legacy systems.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T11:36:15.609498Z",
+      "backingPluginId": "plugin_01CjcEfhaNtHUCpjzRyWdpHe"
+    },
+    {
+      "skillId": "skill_01QHUbpju8VumiTi7HqH94Kr",
+      "name": "blind-consider-the-opposite",
+      "description": "Use when evidence seems to confirm an existing belief, research keeps agreeing with the hypothesis, data is ambiguous, or a first explanation feels satisfying.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T11:36:13.787454Z",
+      "backingPluginId": "plugin_01EDFYrSoNTd2z7ug3V21Ueh"
+    },
+    {
+      "skillId": "skill_01RJBKGitTcJewgnFwDZUSfN",
+      "name": "executing-plans",
+      "description": "Use when carrying out a written implementation plan yourself in the current session, task by task, as the implementer rather than handing tasks to subagents.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T11:41:10.869588Z",
+      "backingPluginId": "plugin_016EpHeDJ7NHNdcC7TFnPEiJ"
+    },
+    {
+      "skillId": "skill_018xWVku82oJA72CwukjMo4H",
+      "name": "blind-falsification",
+      "description": "Use when testing a hypothesis, debugging, validating a fix, designing experiments or test suites, or when checks keep passing.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T11:36:07.916010Z",
+      "backingPluginId": "plugin_0147F6rXr76rB8NwayJ4WkBy"
+    },
+    {
+      "skillId": "skill_01ApfCGsLMmQWmMPco5fdpdQ",
+      "name": "blind-dunning-kruger",
+      "description": "Use in an unfamiliar domain, when something looks right but hasn't been verified, when confidence is high without outside checks, or when judging your own competence at a task.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T11:36:09.952556Z",
+      "backingPluginId": "plugin_01DndGT7osCS7TKqAHipwdzj"
+    },
+    {
+      "skillId": "skill_01NRp1DWXJcPnoXmX8eAriGf",
+      "name": "blind-bias-blind-spot",
+      "description": "Use when tempted to say \"I'm being objective\", when blaming others' views on bias while trusting your own introspection, or after concluding a known bias doesn't apply to you.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T11:36:23.339223Z",
+      "backingPluginId": "plugin_016ZSTdCUESxm1esR94heyJb"
+    },
+    {
+      "skillId": "skill_017tJRVbrKJRQ1XSBFnpC2RT",
+      "name": "blind-red-team",
+      "description": "Use when a group or a single reasoner reached consensus quickly, a plan everyone likes needs review, agreement is unanimous, or a design's security or robustness must be tested.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T11:36:05.327651Z",
+      "backingPluginId": "plugin_01SKUw5oEwxJmjpbKeUSC8iV"
+    },
+    {
+      "skillId": "skill_01FqcD5BCgXY9hj4y5X1MSYm",
+      "name": "blind-unknown-unknowns",
+      "description": "Use when scoping a project, entering an unfamiliar domain, writing a risk register, estimating novel work, or when a plan lists only risks the planner already thought of.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T11:36:02.708331Z",
+      "backingPluginId": "plugin_014zX3te1LkB7aa6rRjtqWPY"
+    },
+    {
+      "skillId": "skill_01ArAiwxcTdZ7PBz1TJhcZXU",
+      "name": "self-directed-growth",
+      "description": "Use at the end of substantial tasks, during idle or scheduled exploration time, or when asked to grow, learn or improve: keep an interests journal with evidence-based likes and dislikes, follow curiosity and boredom signals, research, propose skills, update memory.",
+      "source": "plugin",
+      "updatedAt": "2026-11-28T21:50:25.012058Z",
+      "backingPluginId": "plugin_01Gnj33StRkRniBoGDz3wcYp"
+    },
+    {
+      "skillId": "skill_015bTA88RwEU8KuHoYRuTkmo",
+      "name": "blind-curse-of-knowledge",
+      "description": "Use when writing docs, error messages, onboarding, tutorials, API designs, UX copy, or teaching, or when something you built seems self-explanatory.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T11:36:11.883839Z",
+      "backingPluginId": "plugin_01D41wnseehKCNMuUevCT3ap"
+    },
+    {
+      "skillId": "skill_016CBP2Ji4q97k26yxbcupKX",
+      "name": "generator-evaluator-loop",
+      "description": "Use for substantial work (code, documents, designs, research) where quality matters: set gradable criteria first, have a separate evaluator review the output, and hand off state across sessions.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T10:22:36.345973Z",
+      "backingPluginId": "plugin_01N5kFbZcnmRZepbURBtmC4u"
+    },
+    {
+      "skillId": "skill_01Pqy1TrwJ9pjk8UEqjB6ZMD",
+      "name": "perspective-council",
+      "description": "Use for hard questions, plans or decisions where one line of reasoning could miss something: run 3-4 different reasoning methods, make them rebut each other, then synthesize.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T17:38:26.797257Z",
+      "backingPluginId": "plugin_01RX43eGn25dF6LYsKxLztus"
+    },
+    {
+      "skillId": "skill_01TSRHoPiSVTWQrm6EVu6Czn",
+      "name": "structured-outputs-and-citations",
+      "description": "Produce schema-valid JSON with Claude structured outputs (output_config.format / json_schema) and ground answers in exact source passages with the Citations API. Use when you need parseable JSON, guaranteed tool-argument types with strict: true, or document Q&A that must show supporting quotes — and when those two features collide, because citations and structured outputs cannot be combined.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T10:20:35.589543Z",
+      "backingPluginId": "plugin_01DV8yh2kSPgkA6BqT2rWrJe"
+    },
+    {
+      "skillId": "skill_01SjfpF3iKHDWSDooXBxkyDV",
+      "name": "tool-use-design",
+      "description": "Design reliable Claude tool-calling agents: detailed tool schemas, a correct agentic loop, parallel tool_result formatting, strict tool use, and programmatic tool calling from the code-execution sandbox. Use when defining tools, debugging tool_use / tool_result / is_error handling, enabling strict: true, reducing tool-result context bloat, or deciding whether allowed_callers and programmatic calling are a fit.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T10:20:37.761292Z",
+      "backingPluginId": "plugin_019Y9pVuFGu864Pjp32Ptx7t"
+    },
+    {
+      "skillId": "skill_01Y6qKafyiXZ9hy1sgk6Rp5A",
+      "name": "agent-character-charter",
+      "description": "Use when designing, auditing or testing an agent's personality, voice or system prompt, when tone drifts over a long session, or when separating intended growth from drift (Agent Character Design).",
+      "source": "plugin",
+      "updatedAt": "2026-11-28T21:49:32.671074Z",
+      "backingPluginId": "plugin_01SFUx9Sd4dC5Vr728GsTdkw"
+    },
+    {
+      "skillId": "skill_01UjTTiamQwpcneZC8g96tAE",
+      "name": "blog-writer",
+      "description": "Use when turning a topic or brief into a finished, researched, SEO-aware blog post or article (title, meta description, slug, keywords) without back-and-forth.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T10:20:39.256264Z",
+      "backingPluginId": "plugin_01YAoutefr3JdyADCiBnb1nZ"
+    },
+    {
+      "skillId": "skill_01RV88WLwQV1i8rbNfdBDEa3",
+      "name": "prompt-caching-and-cost",
+      "description": "Cut Claude API cost and latency with prompt caching, cache diagnostics, and the Message Batches API (50% off). Use when placing cache_control breakpoints, debugging cache_read_input_tokens of 0, pre-warming a cache, choosing 5-minute vs 1-hour TTL, combining caching with tools, or sending large async/eval workloads through Message Batches.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T10:20:33.431752Z",
+      "backingPluginId": "plugin_016ahP8dePrJGsfWNydcvEJn"
+    },
+    {
+      "skillId": "skill_01EjpLNGJG1cA6Cixyac5kYG",
+      "name": "vision-pdf-and-files-api",
+      "description": "Use when sending images or PDFs to Claude, working with bounding-box coordinates after resize, using the Files API, or choosing between server-side code execution and the client-side bash tool.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T10:19:05.243643Z",
+      "backingPluginId": "plugin_018rVRggA2F74qUYJPzCGANS"
+    },
+    {
+      "skillId": "skill_01PHzkiGNGL2R359pAQdNDpf",
+      "name": "long-horizon-context",
+      "description": "Keep long-running Claude conversations and agents inside the context window using on-demand or threshold compaction, context editing (clear tool results / thinking), and complementary levers (tool search, programmatic tool calling, prompt caching). Use when history approaches the context limit, quality degrades as turns accumulate, old tool_result blocks crowd the window, or you need to choose among compaction, context-management edits, and other context-pressure strategies.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T10:20:31.244635Z",
+      "backingPluginId": "plugin_01UhESSuP8evduQabLVTifTr"
+    },
+    {
+      "skillId": "skill_01VRhiumS9aw1V2URXqud1Km",
+      "name": "rowbotham-application",
+      "description": "Use when someone in Canada needs help appealing a Legal Aid criminal refusal or preparing a Rowbotham application for state-funded counsel under Charter ss. 7 and 11(d).",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T10:19:06.460786Z",
+      "backingPluginId": "plugin_017NkmgvcUjhug42fmok4M2S"
+    },
+    {
+      "skillId": "skill_016vY43X49dEXR2d1us6SfYH",
+      "name": "llm-evals-and-guardrails",
+      "description": "Define measurable success criteria, build automatable evals (code-graded or LLM-as-judge), and harden a Claude app against hallucinations, jailbreaks, prompt injection, prompt leak, inconsistency, latency, and streaming refusals. Use when standing up an evaluation harness, reducing made-up claims, defending against direct or indirect prompt injection, tightening output consistency, cutting latency, or handling stop_reason refusal.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T10:20:29.253079Z",
+      "backingPluginId": "plugin_01N3wKcAA7VxPuED5YGgfozJ"
+    },
+    {
+      "skillId": "skill_01CWKULL8BJfoGgnVuw9kXqU",
+      "name": "translator",
+      "description": "Use when translating text between languages while preserving tone, idioms, formatting, and untouched code blocks.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T10:10:20.139272Z",
+      "backingPluginId": "plugin_01N5vbxB7W5m3W6HbX3s58Zn"
+    },
+    {
+      "skillId": "skill_0134k7VFNouMUzFJ5rj5HwMt",
+      "name": "managed-agents",
+      "description": "Use when building with Anthropic Managed Agents: agents, sessions, environments, built-in tools, budgets, and multiagent orchestration.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T10:18:49.375593Z",
+      "backingPluginId": "plugin_01XTzkPu12vLdEqP7wkVsV1x"
+    },
+    {
+      "skillId": "skill_01955Deo9GSeKGRnvkAdg2WJ",
+      "name": "meeting-minutes",
+      "description": "Use when turning raw meeting notes, transcripts, or chat logs into neutral structured minutes with decisions, action items, and open questions.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T10:10:18.843987Z",
+      "backingPluginId": "plugin_01URRShRHcTp1PcLzqZAimNL"
+    },
+    {
+      "skillId": "skill_01FCGW61Hnm6dMArBUTJpjup",
+      "name": "session-handoff-notes",
+      "description": "Use for multi-session or long-running work (projects spanning chats, days or context resets): keep a progress log and task list in the repo, start each session by reading them, end by updating them.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T10:10:01.940097Z",
+      "backingPluginId": "plugin_011fEuZh96vAvpnskRnfTYE5"
+    },
+    {
+      "skillId": "skill_01W7yR4yMzYXxTBRj3wWxbTQ",
+      "name": "thinking-and-effort",
+      "description": "Use when configuring Claude adaptive or extended thinking, effort levels including per-message effort, preserved thinking and prefix checks, steering thinking, or controlling reasoning cost.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T10:19:01.098119Z",
+      "backingPluginId": "plugin_01EZKq1dTcapukERSnejuiSe"
+    },
+    {
+      "skillId": "skill_01YPNrJTTp4yyBUMv1ox7XKF",
+      "name": "web-researcher",
+      "description": "Use when researching a question or topic from current primary sources and producing a structured brief with citations, conflicts, and gaps.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T10:10:21.664469Z",
+      "backingPluginId": "plugin_01LesZtkCP3f75GWL4cUwQth"
+    },
+    {
+      "skillId": "skill_01TbS7199bDqzWvNBuyV8wXe",
+      "name": "fact-checker",
+      "description": "Use when verifying factual claims against current primary sources and returning a structured verdict (true to false, or unverified) with citations.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T10:07:06.039132Z",
+      "backingPluginId": "plugin_01TFw22CBVkSYEwcR628pH8i"
+    },
+    {
+      "skillId": "skill_01TAkmgFExs9XSwwJi9DwMni",
+      "name": "diverse-reasoning-debate",
+      "description": "Use for hard, high-stakes decisions or problems with competing valid answers: run a debate where each voice uses a different reasoning method, then synthesize a verdict.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T10:10:00.497229Z",
+      "backingPluginId": "plugin_01CDegMkHhGtJMEvHbgFa611"
+    },
+    {
+      "skillId": "skill_01MBkcjBA93T7CyFYWAXnytf",
+      "name": "computer-and-browser-use",
+      "description": "Use when building or debugging Anthropic computer use or browser use toolsets, SDK drivers, safety and permissions, and sequential agent execution loops.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T10:07:04.379732Z",
+      "backingPluginId": "plugin_01A4iAoexUs9yhu5jmGUe5SR"
+    },
+    {
+      "skillId": "skill_01B6i6WNyAUCcRx7UTbdndSe",
+      "name": "china-market-overview",
+      "description": "Use when pulling a factual Chinese A-share market overview: major indices, hot industry and concept boards, and market capital flow, via akshare or live market sources.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T10:06:56.291379Z",
+      "backingPluginId": "plugin_015Gjts5VDtFt1xJ8u3ycwbx"
+    },
+    {
+      "skillId": "skill_01JUXY9eSrTnZdrFRnaQGHyb",
+      "name": "china-a-share-quote",
+      "description": "Use when fetching real-time spot quotes, K-line OHLCV history, and major index snapshots for Chinese A-shares (SH/SZ/BJ), via akshare or verified market data sources.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T10:06:53.434996Z",
+      "backingPluginId": "plugin_01CefoqBKXdFj3ZVQYvfREMF"
+    },
+    {
+      "skillId": "skill_01QUjC8qNVMjqgu5hLEQ33xm",
+      "name": "cloud-model-deployment",
+      "description": "Use when deploying Claude on Amazon Bedrock (mantle or runtime), Google Cloud Vertex AI (Anthropic-managed or Google-managed), or Microsoft Foundry, or setting up the MCP connector and MCP tunnels.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T10:07:01.343752Z",
+      "backingPluginId": "plugin_01KiqaWurNXJZth6HqbyvXUW"
+    },
+    {
+      "skillId": "skill_016rBWjkYFQV2s7BvEDp4LQE",
+      "name": "platform-admin-and-operations",
+      "description": "Use when managing Claude workspaces, API and Admin keys, usage and cost reporting, rate and spend limits, models and pricing, or official Anthropic SDKs and the ant CLI.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T10:06:59.752824Z",
+      "backingPluginId": "plugin_01LTJCcScaARdX3oA5x9D2mh"
+    },
+    {
+      "skillId": "skill_01G7YStX8QZFK7oUnF86sSVa",
+      "name": "code-explainer",
+      "description": "Use when explaining what a code snippet, file, or diff does, flagging bugs/risks/smells, and listing unverified assumptions.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T10:07:02.792030Z",
+      "backingPluginId": "plugin_01QaW9CbB6GUGmuS2PHRgzip"
+    },
+    {
+      "skillId": "skill_0174vEx844pBNaqbQB8wfCUt",
+      "name": "china-a-share-news",
+      "description": "Use when gathering latest news and official company announcements (公告) for Chinese A-share stocks by ticker or market-wide, via akshare or exchange disclosure sources.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T10:06:50.879031Z",
+      "backingPluginId": "plugin_01GHoucu5jUXBtMyKtcnTxdb"
+    },
+    {
+      "skillId": "skill_012CxPM219Aax69VrFsvTa1L",
+      "name": "china-a-share-fundamentals",
+      "description": "Use when pulling structured financial metrics (revenue, EPS, ROE, margins) by reporting period for Chinese A-share stocks (Shanghai/Shenzhen tickers), via akshare or official filings.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T10:06:48.663209Z",
+      "backingPluginId": "plugin_01H9q6z8VABMDGUGBEGrEiRU"
+    },
+    {
+      "skillId": "skill_013DhmiU9ncZWHa3LZVB6vCw",
+      "name": "agent-skills-best-practices",
+      "description": "Use when designing, auditing, or refactoring Agent Skills (SKILL.md) using progressive disclosure, frontmatter validation, degrees of freedom, and script/workflow best practices.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T10:03:41.070650Z",
+      "backingPluginId": "plugin_01Bfow3xsoCcauuuv5EaLjvT"
+    },
+    {
+      "skillId": "skill_01VuUEwxPcDaXFgD4Hc9xTz5",
+      "name": "requesting-code-review",
+      "description": "Use after finishing a feature, a tricky bug fix, or before merging or opening a PR: review the diff against the requirements with fresh eyes and get a ranked list of issues and a merge verdict.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T09:50:33.847318Z",
+      "backingPluginId": "plugin_013hVXoVw9qcP8Hkb7niWNsB"
+    },
+    {
+      "skillId": "skill_01BTA4eXmEhaRwyfDtotq315",
+      "name": "receiving-code-review",
+      "description": "Use when receiving code review feedback (from the user, a PR reviewer or a review bot), before implementing it: verify each point, ask about unclear items, push back with reasons.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T09:50:32.633960Z",
+      "backingPluginId": "plugin_01PVrfbebQ4QXM5a92DDXx3r"
+    },
+    {
+      "skillId": "skill_019ds3Udt2mceymyr9ESbGfb",
+      "name": "cc-docs-live",
+      "description": "Use when working with Claude Code CLI, plugins, hooks, MCP servers, skills, settings or any Claude Code feature: fetch the live official docs instead of guessing.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T09:30:05.732520Z",
+      "backingPluginId": "plugin_01QDouB5wPdmmHJPq8Bd4icC"
+    },
+    {
+      "skillId": "skill_01XcXXnTQ99ahcjn9KX7pjAo",
+      "name": "using-tmux-for-interactive-commands",
+      "description": "Use when a command needs a live terminal (vim, nano, REPLs, git add -p, full-screen TUIs, prompts that wait for typing): drive it through a detached tmux session.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T09:36:21.501465Z",
+      "backingPluginId": "plugin_01ErpvXbzoBJXnuZXd23AeFm"
+    },
+    {
+      "skillId": "skill_013G9zhS1bFt37tTVk9LaGoD",
+      "name": "brainstorming",
+      "description": "Use before any creative work (building features, changing behavior, or planning anything new, in software or not) to find out what the person actually wants before building.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T09:18:31.201542Z",
+      "backingPluginId": "plugin_016oK8PZdKshifDELJhcVfmJ"
+    },
+    {
+      "skillId": "skill_01GCK8ZYBb3rPNnaB8ciYKQ6",
+      "name": "writing-plans",
+      "description": "Use when you have a spec or requirements for a multi-step task, before touching code: writes a bite-sized, test-first implementation plan.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T09:18:29.900368Z",
+      "backingPluginId": "plugin_01TpxAYSQB5RqmfXXNk8se9h"
+    },
+    {
+      "skillId": "skill_01BsuNu5AYaQhwDVdwUavVYZ",
+      "name": "cc-plugin-dev",
+      "description": "Use when creating, modifying, testing, releasing or maintaining Claude Code plugins - workflows, structure rules and patterns for the full plugin lifecycle.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T09:15:23.969755Z",
+      "backingPluginId": "plugin_013WUq1w9XHft4xAttja91vf"
+    },
+    {
+      "skillId": "skill_01A2FLqvhyM8mrFs9Bhj62HD",
+      "name": "excel-house-structure",
+      "description": "Use whenever building a new Excel (.xlsx) workbook: applies a fixed sheet structure (README, Summary, Inputs, Data, Calculations, Checks) and layout rules on top of the xlsx skill.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T09:18:11.122862Z",
+      "backingPluginId": "plugin_01PQRVUsUkm6ticFcCXmDZhh"
+    },
+    {
+      "skillId": "skill_01C4yfmRrMhsk8gWezhHAx7v",
+      "name": "multi-provider-plugins",
+      "description": "Use when making Claude Code plugins or skills work in other AI coding assistants (Codex, OpenCode, etc.) - shared-skills architecture, adapters, tool mappings and bootstrap patterns.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T09:17:56.728100Z",
+      "backingPluginId": "plugin_0173V1Ftj3iptiYC2DakGBMK"
+    },
+    {
+      "skillId": "skill_0147vgbvMHanEEwVoYowMLSd",
+      "name": "cmtraceopen-agent-soul",
+      "description": "Operating rules for working on adamgell/cmtraceopen (CMTrace Open log viewer: Tauri v2, React 19, Rust parser crate): evidence-first diagnostics, parser purity, worktree discipline, verification gates.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T09:02:54.885871Z",
+      "backingPluginId": "plugin_011iyBgnjoJEnxZkgosBzc6m"
+    },
+    {
+      "skillId": "skill_01Bv9u1wsDBVgWKcBkZZFEHE",
+      "name": "threadplane-gtm",
+      "description": "Go-to-market rules for Threadplane (open-source Angular agent UI): positioning and naming, two-track ICP and CTAs, honest measurement, phase gates, non-goals, and the weekly /gtm snapshot. Use for Threadplane marketing work.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T09:04:42.375503Z",
+      "backingPluginId": "plugin_01Ggp7a1haS4gbTqNBxS1yCo"
+    },
+    {
+      "skillId": "skill_01LtvRAvPTSfoJ4M3k4MGJsF",
+      "name": "intentkit-tool-review",
+      "description": "Review IntentKit (crestalnetwork/intentkit) code, especially toolsets under intentkit/tools/: fetch files, check rate limits, billing, input checks, network-request safety and error leaks, report by severity.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T08:59:43.799510Z",
+      "backingPluginId": "plugin_012JX4ie7t9y3CRN8VMumWkM"
+    },
+    {
+      "skillId": "skill_01CwQ9anzKqSoAF34wgNH8Gt",
+      "name": "goal-verifier",
+      "description": "Check a finished task against the user's original goal before calling it done: testable criteria, evidence for each, met / partly met / not met. Use at the end of multi-step tasks.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T08:46:47.159643Z",
+      "backingPluginId": "plugin_01QeTAdm9mw6dLXkex8ddepk"
+    },
+    {
+      "skillId": "skill_01XqfQ4neF8tdrnNAvSv9a3B",
+      "name": "product-requirements-doc",
+      "description": "Write a product requirements document (PRD): problem, users, goals and non-goals, user stories, prioritized requirements, success metrics, risks, open questions. Use for PRDs, specs or feature briefs.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T08:46:44.315326Z",
+      "backingPluginId": "plugin_01VuFK87vkzpaM1DaaD6J7wQ"
+    },
+    {
+      "skillId": "skill_01PYzcf2HLF3PsE5bMAKo1Rn",
+      "name": "cc-docs",
+      "description": "Use when working with Claude Code CLI, plugins, hooks, MCP servers, skills, settings or any Claude Code feature - points to the official docs instead of guessing.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T09:15:22.697870Z",
+      "backingPluginId": "plugin_01Ry8Z9ynhhHYt6cEDk3gVt6"
+    },
+    {
+      "skillId": "skill_01Dp4w9wMuBvGNqRBuxmNBrw",
+      "name": "hitl-approver",
+      "description": "Pause for human approval before high-impact or irreversible actions (deletes, sends, payments, deploys, force-push, permission changes): classify risk, show exactly what happens, wait for a clear yes.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T08:46:45.525720Z",
+      "backingPluginId": "plugin_017dq6yiXF1R3ug4dWeMwjpm"
+    },
+    {
+      "skillId": "skill_01Rgmz2V4iCfWN36tubrrvEz",
+      "name": "opportunity-solution-tree",
+      "description": "Structure product discovery as an opportunity solution tree: one outcome, customer opportunities, several solutions each, and small assumption tests. Use when deciding what to build next.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T08:46:42.093726Z",
+      "backingPluginId": "plugin_0156rwCwbRhZSNancGRDxzUe"
+    },
+    {
+      "skillId": "skill_01HMyYsn46Z7x8TwwzJ5TX78",
+      "name": "what-could-break",
+      "description": "Find what a code change could break outside its own diff: callers, implementers, configs, stored data, APIs, migrations, tests and docs. Use before merging, reviewing a refactor, or 'what could this break?'.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T08:46:39.589982Z",
+      "backingPluginId": "plugin_01CuB8eavVC42x1NjK6ZjRZz"
+    },
+    {
+      "skillId": "skill_011Go7WVZnYLuc4Z4V65eAbj",
+      "name": "pre-ship-gate",
+      "description": "Go/no-go checklist before and right after a deploy: CI green on the exact commit, safe migrations, config present, rollback ready, then verify the live revision is right and healthy.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T08:46:38.235977Z",
+      "backingPluginId": "plugin_01T4Ckf3TztQGmudMytM7C6m"
+    },
+    {
+      "skillId": "skill_01DdZTbW6os2XGbN13ngKrtr",
+      "name": "cron-doctor",
+      "description": "Write, explain, validate and debug cron schedules: English to cron and back, next run times, timezone and DST traps, jobs that don't run. Covers Unix cron, GitHub Actions, Kubernetes, AWS and Quartz.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T08:46:35.541502Z",
+      "backingPluginId": "plugin_01SYDpRgrZsv8WDnRrFcia7U"
+    },
+    {
+      "skillId": "skill_01UWAZwYLZ32tKeu8QFbeFZK",
+      "name": "idea-autopsy",
+      "description": "Pressure-test a business or product idea before building: problem, alternatives, competitors, why now, willingness to pay, distribution, economics, riskiest assumptions, then go / pivot / stop and cheap tests.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T08:46:31.291242Z",
+      "backingPluginId": "plugin_01Rz2pKUw3m5jyBW4pPRyP9f"
+    },
+    {
+      "skillId": "skill_01DX7t2ez3ndsxfczMZoaqzM",
+      "name": "sql-performance-audit",
+      "description": "Audit SQL for performance and cost: missing indexes, full scans, N+1, SELECT *, non-sargable filters, OFFSET pagination. Reads EXPLAIN plans and proposes verified fixes. Use for slow queries or big DB bills.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T08:46:36.887365Z",
+      "backingPluginId": "plugin_01HtKvjNjHKTcryk5QXAomdN"
+    },
+    {
+      "skillId": "skill_01QXbvfLbANtwrkjVozjUJLH",
+      "name": "skill-security-audit",
+      "description": "Vet a third-party skill, plugin or MCP server before installing: prompt injection, hidden text, risky scripts, network and credential access, overbroad permissions. Verdict: install / with changes / don't.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T08:46:34.322448Z",
+      "backingPluginId": "plugin_011qJqRDL2NvoNPajNpDdne3"
+    },
+    {
+      "skillId": "skill_013ABswyjGUQ36c1PZ1etAYj",
+      "name": "unslop",
+      "description": "Edit AI-sounding prose into plain, specific writing: cut filler, hedges, stock phrases and formulaic structure while keeping meaning and voice. Use to make text sound less like AI or tighten a draft.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T08:46:32.862921Z",
+      "backingPluginId": "plugin_01E2ferQ8wXiamZfqcjJB1bE"
+    },
+    {
+      "skillId": "skill_01PYyHA87kb5pghzJeR2r7CF",
+      "name": "accessible-color-review",
+      "description": "Review UI, chart or design colors for accessibility: computed WCAG 2.x contrast ratios, color-blind safety, not relying on color alone, and compliant replacement colors. Use for contrast checks.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T08:46:40.834676Z",
+      "backingPluginId": "plugin_0124rsoxenCLmtzP6X9BJgn9"
+    },
+    {
+      "skillId": "skill_01WAog8tasknBpL9vZhmv3TQ",
+      "name": "falsify",
+      "description": "Test a hypothesis by trying to disprove it: state it precisely, list rival explanations, define what would refute each, gather and grade evidence. Use for debugging theories, research claims or 'is X true?'.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T08:46:29.018885Z",
+      "backingPluginId": "plugin_019iepxbmAz884j1nByQkKUj"
+    },
+    {
+      "skillId": "skill_01XkfScbu86spkcwvgAHFgEh",
+      "name": "verification-before-completion",
+      "description": "Use before claiming work is complete, fixed, passing or delivered — code or document files (docx, pdf, pptx, xlsx) — and before commits, PRs or sending files: verify first.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T07:56:59.984798Z",
+      "backingPluginId": "plugin_01TvyVrmzZpKGNAHRAiifdn5"
+    },
+    {
+      "skillId": "skill_017eX4hegXbVMx4DvmfA6kQ1",
+      "name": "lekker-review",
+      "description": "Multi-agent GitHub PR code review: isolated worktree, context gathering, 5 specialist reviewers, verified findings, markdown review saved to ~/code-reviews/, optional --fix. Use for 'review this PR', 'lekker review', or a PR URL.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T05:43:52.889058Z",
+      "backingPluginId": "plugin_01JjVbzBvZacYyto22f7AKoe"
+    },
+    {
+      "skillId": "skill_01ALkzVXrwYwNmv8JFYgcsrp",
+      "name": "deep-thinking-lenses",
+      "description": "Think a hard question, plan or decision through with first principles, steelmanning, pre-mortem and more. Use for 'think this through', 'stress-test this', or high-stakes choices.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T06:58:20.607236Z",
+      "backingPluginId": "plugin_01LD5YjuqNuaXVQStB3uGWLz"
+    },
+    {
+      "skillId": "skill_014AWu8DGxNottodqZnVq52m",
+      "name": "model-api-reference",
+      "description": "Reference for the Claude API and Anthropic SDKs: model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, migration. Use when code or questions involve Claude/Anthropic; skip when another LLM provider is named.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T05:43:51.445616Z",
+      "backingPluginId": "plugin_01GHdfon1pKgZ8yQyKhCdv8c"
+    },
+    {
+      "skillId": "skill_01S9k6nQNx2GGyMF6FKFgpPW",
+      "name": "ffmpeg",
+      "description": "Process video and audio with ffmpeg/ffprobe: inspect, convert, trim, resize, compress, combine/concatenate clips, fade, extract frames or audio, make GIFs, add subtitles or overlays. Use for any video/audio file edit.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T04:06:23.329000Z",
+      "backingPluginId": "plugin_017j7dsJm2J4BWkcZwpsqcVF"
+    },
+    {
+      "skillId": "skill_01WgBf5AhfX7DRNGV2ztnxsV",
+      "name": "skill-graphs",
+      "description": "Organize a multi-file skill's reference material as a linked graph: per-file frontmatter descriptions, wikilinks in prose, an INDEX.md entry point and maps of content. Use when a skill folder outgrows one SKILL.md.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T04:07:43.257772Z",
+      "backingPluginId": "plugin_01Srsz3MqUhedpfmZGXw3iEi"
+    },
+    {
+      "skillId": "skill_01CKeRnowAstd5iKE61RXw3R",
+      "name": "postmortem",
+      "description": "Run a session postmortem: trace every correction and wasted loop, audit the skills used (or that should have been), and propose concrete skill fixes or new skills. Use for '/postmortem', 'what did we learn?', or at the end of a long session.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T04:06:26.711309Z",
+      "backingPluginId": "plugin_01FCTFYbdfJnAKoXtTuMiDpV"
+    },
+    {
+      "skillId": "skill_01USg4MCskNNTHSDqjKjyYgX",
+      "name": "ai-ml-engineering",
+      "description": "Use when building an end-to-end ML system: data pipeline, model selection and training, evaluation, hyperparameter tuning, compression, serving an inference API and monitoring drift.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T03:37:37.329186Z",
+      "backingPluginId": "plugin_01Guk8TwoWvunptrRZZ81jhP"
+    },
+    {
+      "skillId": "skill_01KS3oGuDYgABq4oYWymNp9t",
+      "name": "physics-simulation",
+      "description": "Use when building interactive or visual physics simulations (pendulums, projectiles, orbits, particles, springs, collisions, fields) in JavaScript/Canvas/Three.js or Python, with correct integrators and units.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T03:37:34.822367Z",
+      "backingPluginId": "plugin_01CG8DQyFjtnA1q2S3L77g4n"
+    },
+    {
+      "skillId": "skill_015qRKKm62VrDYV8HYS4xBtB",
+      "name": "imagemagick",
+      "description": "Process images with ImageMagick: resize, crop, convert formats, compress, watermark or annotate, composite, thumbnails, montages, side-by-side strips, collages and batch jobs on PNG/JPG/GIF/WebP. Use for any image file edit.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T04:06:25.107081Z",
+      "backingPluginId": "plugin_01YTxdtPU4Brr1aSRAarY39s"
+    },
+    {
+      "skillId": "skill_01U7APoXi5Zkbrfx7zUXRs1P",
+      "name": "meme-code-hybrids",
+      "description": "Use when adding humor or personality to an app's UI: playful loading states, error messages, empty states, progress gamification and shareable copy, tuned to the audience and kept accessible.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T03:37:36.135372Z",
+      "backingPluginId": "plugin_011hbp6rZ6ANcr1E26tanWWG"
+    },
+    {
+      "skillId": "skill_01MbxgLiJp7LZU7dwM8gTPid",
+      "name": "efficient-code",
+      "description": "Use when optimizing code for speed, memory or bundle size, or when asked for lean, no-fluff implementations: profiling first, algorithm and data-structure choice, caching, batching, frontend and backend performance.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T03:36:54.247166Z",
+      "backingPluginId": "plugin_0149mzfNeH5nYQMahrchbdJu"
+    },
+    {
+      "skillId": "skill_01YQy3Vc3V9PniX8HL5CM5QE",
+      "name": "real-time-research",
+      "description": "Use when the user wants current trends, sentiment, news or market signals on a topic, product or company: multi-source web research with dated, cited findings and clear confidence levels.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T03:36:55.739170Z",
+      "backingPluginId": "plugin_01DrypVND4a57WJCYvQsfbSJ"
+    },
+    {
+      "skillId": "skill_01KiMTRJCGaE8ndY6YtJvJXy",
+      "name": "supabase-auth",
+      "description": "Use when adding Supabase auth, Postgres tables, Row Level Security, realtime subscriptions or storage uploads to a web app (especially Next.js with @supabase/ssr).",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T03:32:45.408843Z",
+      "backingPluginId": "plugin_01XQiHJcJQWDf9y64D3EFFia"
+    },
+    {
+      "skillId": "skill_01JEMqMrF772serbVkk4ze7b",
+      "name": "tailwind-shadcn",
+      "description": "Use when building React UI with Tailwind CSS and shadcn/ui: setup, theming with CSS variables and dark mode, composing accessible components, forms, tables, dialogs and variants with cva.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T03:32:46.914206Z",
+      "backingPluginId": "plugin_01GvSj4vebDocnGGLF3BCeAb"
+    },
+    {
+      "skillId": "skill_016UtUx983aVBLUAu8xfUjMX",
+      "name": "nextjs-fullstack",
+      "description": "Use when building or reviewing a full-stack Next.js App Router app in TypeScript: server vs client components, data fetching and caching, route handlers, server actions, auth, forms with Zod, performance.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T03:32:44.178253Z",
+      "backingPluginId": "plugin_01A2RvEbDQAmS8bNf56Yotgz"
+    },
+    {
+      "skillId": "skill_011nEjewRWYp3fkMojJfhHvR",
+      "name": "expo-react-native",
+      "description": "Use when building or reviewing a cross-platform mobile app with Expo and React Native: Expo Router navigation, theming, API and auth services, secure storage, device features, builds with EAS.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T03:36:52.916182Z",
+      "backingPluginId": "plugin_012hU5JpvuohujaxmRBNRCiY"
+    },
+    {
+      "skillId": "skill_01EJcd3RicEnwYuppRzz3mKe",
+      "name": "fastapi-best-practices",
+      "description": "Use when building or reviewing a FastAPI backend: project layout, Pydantic v2 settings and schemas, SQLAlchemy 2.0, auth with JWT, dependency injection, testing, Docker.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T03:30:10.323072Z",
+      "backingPluginId": "plugin_01NPua5KiRGKNCdqwy1ZAhQE"
+    },
+    {
+      "skillId": "skill_018x2edy2472GW44Udm1X56C",
+      "name": "code-review",
+      "description": "Use when reviewing a pull request, diff or codebase for bugs, security, performance, design and test gaps, and producing severity-ranked, actionable findings.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T03:30:08.803451Z",
+      "backingPluginId": "plugin_01Kpnur89jA79LLDmhkr1ZVv"
+    },
+    {
+      "skillId": "skill_018Bsy7xUEUwDyv7HxBvPJaa",
+      "name": "test-driven-development",
+      "description": "Use when writing new features or fixing bugs test-first, or setting up a test suite: red-green-refactor, test structure, mocking, coverage targets, CI.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T03:30:07.001629Z",
+      "backingPluginId": "plugin_01U3vPPNArmy7wG5FpBZj2Lf"
+    },
+    {
+      "skillId": "skill_01X1kBdx84MV9RANug5ujrcb",
+      "name": "agent-skills-spec",
+      "description": "Create, review or validate a skill folder and SKILL.md against the open Agent Skills spec (agentskills.io), or edit that site's Mintlify docs source.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T03:20:13.002323Z",
+      "backingPluginId": "plugin_016kQuywHu7CRzmQR41FWhgA"
+    },
+    {
+      "skillId": "skill_01FmLwUSaPpYCjpnm9F8zzLN",
+      "name": "roommate-agreement",
+      "description": "Write a plain-language roommate agreement covering money, chores, guests, noise, food, temperature, communication and the exit plan, plus a house-meeting script.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T02:07:01.305450Z",
+      "backingPluginId": "plugin_01BKxFFPNaxauqXHLUShzEh8"
+    },
+    {
+      "skillId": "skill_013y6K8WdkJ7954SbEMjGkLR",
+      "name": "tenant-rights-explainer",
+      "description": "Explain a renter's likely rights in a specific situation (repairs, rent increase, eviction, deposit, entry), the written next step, evidence to keep, and where to get local help.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T02:07:00.012563Z",
+      "backingPluginId": "plugin_01J6kANNurBfaFGoTjdcyPg3"
+    },
+    {
+      "skillId": "skill_01EyNkE2xus7e1mLrYZeLy5Y",
+      "name": "repair-request-escalation",
+      "description": "Get a landlord to fix things: a dated repair request, severity triage, an escalation ladder with letters, and tenant remedies with their prerequisites flagged.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T01:55:13.757109Z",
+      "backingPluginId": "plugin_01YFCJuwq1zkpinAzv46687u"
+    },
+    {
+      "skillId": "skill_01ThhV85iVBLejQ5jKS6BtRF",
+      "name": "domain-modeling",
+      "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T01:55:00.944201Z",
+      "backingPluginId": "plugin_014hJfQVTUfSbT521EzkQeCg"
+    },
+    {
+      "skillId": "skill_01Hfg8yEJJGhH68qYPHFJnCh",
+      "name": "pay-stub-decoder",
+      "description": "Decode a pay stub line by line: every deduction explained, the gross-to-net waterfall, the common payroll errors checked, and the fixes to raise with payroll.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T01:55:09.761281Z",
+      "backingPluginId": "plugin_017xskDqscbXJfs6JQfKRtUS"
+    },
+    {
+      "skillId": "skill_01CxHVbgFrfLzwaeFVeS9H4d",
+      "name": "teach",
+      "description": "Teach the user a new skill or concept over multiple sessions in a stateful workspace (mission, lessons, references, learning records). Use when the user asks to be taught something.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T02:06:57.383686Z",
+      "backingPluginId": "plugin_01L2wNFxmVXkaYRjGbEiZjEb"
+    },
+    {
+      "skillId": "skill_01GMHDdqBcdTpn2fZRA1GuVT",
+      "name": "moving-house-checklist",
+      "description": "Turn a move date into a timed plan: countdown by week, address and utility changes, renter deposit track, packing plan, and moving-day essentials.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T01:55:11.867416Z",
+      "backingPluginId": "plugin_01P8MYuiBcfM9YdQEW1X7zed"
+    },
+    {
+      "skillId": "skill_0187PVn7FMMtSG1rxmPfGzQs",
+      "name": "writing-for-agents",
+      "description": "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T02:06:58.698642Z",
+      "backingPluginId": "plugin_01RE3xkCUhKu2DZxnp5u3bwz"
+    },
+    {
+      "skillId": "skill_01T2XxygayAij5yALMete6ef",
+      "name": "emergency-doc-kit",
+      "description": "Assemble the grab-and-go document kit for a disaster: a checklist by category, a three-layer storage plan (go-bag, protected originals, encrypted cloud), key info, and a home inventory.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T01:54:59.456826Z",
+      "backingPluginId": "plugin_01DgiHP9FMdy9FwyYjrT3xWE"
+    },
+    {
+      "skillId": "skill_01Vp5uNChmeAufM6LNRCtoCz",
+      "name": "credit-from-scratch",
+      "description": "Build a credit history from zero in a new country: why it reset, starter products that report, score-building habits, newcomer traps, and a realistic timeline.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T01:54:58.091670Z",
+      "backingPluginId": "plugin_01Y7mazdby3U2SSmwiJEVZkG"
+    },
+    {
+      "skillId": "skill_01RNFDarX5t822QRWSModsDu",
+      "name": "informational-interview-prep",
+      "description": "Prepare for an informational interview: a low-friction outreach message, goal-tuned questions, how to run the chat, what not to do, and a follow-up.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T01:54:56.583001Z",
+      "backingPluginId": "plugin_01VCHs9ez5xGUB5BEGixea9d"
+    },
+    {
+      "skillId": "skill_01GCqYt52xctrcEuwGA4rtG6",
+      "name": "demand-letter",
+      "description": "Draft a firm, professional demand letter (payment, breach, cease-and-desist, refund) with facts, basis, a specific demand, and a deadline. Not legal advice.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T01:54:53.893070Z",
+      "backingPluginId": "plugin_01Tta4mUA5a4JyoKKDpxaRV6"
+    },
+    {
+      "skillId": "skill_01ChNY5Q3AbrVAYxdp6z4gUm",
+      "name": "crucible",
+      "description": "Stress-test a high-stakes idea by convening a multi-persona council that debates, rebuts, and returns a verdict. Explicit invocation only ('crucible', '/crucible').",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T01:51:21.369985Z",
+      "backingPluginId": "plugin_01BouRDmCvENRaGgiRWQyVLf"
+    },
+    {
+      "skillId": "skill_01TESepsqHzrvQ1skQnf17MK",
+      "name": "difficult-conversation",
+      "description": "Prepare for and script a hard conversation (conflict, bad news, a boundary, an apology): the real goal, their view, an opener, key points, and responses to likely reactions.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T01:54:55.306151Z",
+      "backingPluginId": "plugin_0155c7CbLe63fUoUUrvqz8HS"
+    },
+    {
+      "skillId": "skill_01UytXkxGXidQybXGhKRPVar",
+      "name": "follow-up-chaser",
+      "description": "Find email threads where you're waiting on someone and draft polite nudges on an escalation ladder. Draft-only; the user always sends.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T01:51:17.042338Z",
+      "backingPluginId": "plugin_01FcCLrbEaZ9yXAvKp39sjJ7"
+    },
+    {
+      "skillId": "skill_01CfPS8NpQgcwR2RKH2ruoCA",
+      "name": "formal-appeals",
+      "description": "Use when writing appeals, reconsideration requests, formal complaints or dispute letters to institutions (insurers, banks, councils, tax offices, employers, benefits agencies).",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T01:48:52.735585Z",
+      "backingPluginId": "plugin_01CwvKF2PMoHCunH4EnMBKR6"
+    },
+    {
+      "skillId": "skill_01Fo5aZT9vGKRaefQH9ajNeX",
+      "name": "reference-letter",
+      "description": "Write a credible, specific letter of recommendation or reference for a job, school, or tenancy, with evidence over adjectives and a clear endorsement.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T01:46:56.729491Z",
+      "backingPluginId": "plugin_01DHeVRw9ZvPk8WVRzHFiQ8S"
+    },
+    {
+      "skillId": "skill_01MWhJPAgRkTAsEFwAiyE4wu",
+      "name": "medical-bill-decoder",
+      "description": "Decode an itemized medical bill or EOB into plain English, flag duplicates, unbundling and balance billing, and give scripts for itemization, financial assistance and negotiation.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T01:45:46.038754Z",
+      "backingPluginId": "plugin_017X2qZ2KfgakeCcgtF2TgST"
+    },
+    {
+      "skillId": "skill_01AYaQMJr1MMmwDRjGcXXqcq",
+      "name": "rental-search",
+      "description": "Use when the user is looking for an apartment, room, or rental home and wants listings found, compared within a budget, and messages to landlords drafted.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T01:46:57.693174Z",
+      "backingPluginId": "plugin_01UQweBJt4cmxgUUa2XPYHcJ"
+    },
+    {
+      "skillId": "skill_01JKK1GxX1s92bwMrcWV8TQX",
+      "name": "awkward-message-helper",
+      "description": "Draft the hard personal message you keep putting off (chasing money, backing out, checking in after a fight) with warm-to-direct options, an opener, and the text-or-call judgement.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T01:48:54.954731Z",
+      "backingPluginId": "plugin_018SwPtFxDtKc5rmq64EXmDp"
+    },
+    {
+      "skillId": "skill_01DeuAviMRUiVj3tUjqDVooD",
+      "name": "scam-message-decoder",
+      "description": "Decode a suspicious text, email, call or DM against known scam families: a red/yellow/green verdict, the tells quoted, the safe verification path, and triage if already engaged.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T01:46:58.696101Z",
+      "backingPluginId": "plugin_01LAFqVrBrqaPbsBuiJXgRDv"
+    },
+    {
+      "skillId": "skill_01L7HX7SnG4Z7Y9k83kMXBoQ",
+      "name": "doctor-visit-prep",
+      "description": "Prepare a one-page visit sheet for a doctor's appointment: symptom timeline, real medication list, ranked questions, and advocacy phrases for being heard.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T01:45:47.283348Z",
+      "backingPluginId": "plugin_014eRxL7zpiPANheAth6JZNN"
+    },
+    {
+      "skillId": "skill_01WwJPB6ieamigDQbQbnNDk9",
+      "name": "lease-decoder",
+      "description": "Decode a residential lease into plain English and rank the clauses that can hurt you: decode table, red flags, break-clause and deposit math, what's negotiable.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T01:45:44.600446Z",
+      "backingPluginId": "plugin_01CcRRZSTcFNSpLd2Kk4bLM3"
+    },
+    {
+      "skillId": "skill_017Vz4wTS7MKzSVZ7CyMRFz7",
+      "name": "phone-first-job-applications",
+      "description": "Use when the user wants to find and apply for hourly or service jobs (restaurant, retail, hospitality) near them, mostly from a phone, and track which employers replied.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T01:45:43.215439Z",
+      "backingPluginId": "plugin_011QubCdGiBPpYoFbkdvF172"
+    },
+    {
+      "skillId": "skill_01HnsaiV5GCrszSbw3RRxTKa",
+      "name": "photo-to-document",
+      "description": "Use when the user sends a photo or screenshot of a paper document, form, receipt, letter, or handwritten note and wants it turned into text, a clean PDF, or a fillable copy.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T01:45:42.073508Z",
+      "backingPluginId": "plugin_01KYoZtCC2o9C1A1NHT648fC"
+    },
+    {
+      "skillId": "skill_01Prjq6i2RHMi6ZBB3kVU2MG",
+      "name": "finishing-a-development-branch",
+      "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T01:43:49.056870Z",
+      "backingPluginId": "plugin_012xrxwmwBkgvJCXYVbWXJxv"
+    },
+    {
+      "skillId": "skill_01K8zR3a26rWQQ7k1joopsR9",
+      "name": "boundary-setting-scripts",
+      "description": "Set a boundary with a friend, family member, coworker, or partner: the clear limit, a warm-but-firm script, how to hold it under pushback, and the follow-through.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T01:48:53.853139Z",
+      "backingPluginId": "plugin_01HPRY9X2oWNWMw637zYwNnL"
+    },
+    {
+      "skillId": "skill_015Y4AwcBtsLxVUXJcYDDeob",
+      "name": "fill-in-the-blanks",
+      "description": "Use when the user sends a form, application, template, or document with blanks to fill in and wants it completed from what's already known about them.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T01:45:40.777995Z",
+      "backingPluginId": "plugin_01RCqWs7771xHSoyc7JhTBMA"
+    },
+    {
+      "skillId": "skill_01RA8SsoaWAGcuCzun5e21Yy",
+      "name": "dispatching-parallel-agents",
+      "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T01:43:47.627797Z",
+      "backingPluginId": "plugin_014FMubef7ubo9XmbdmzkFPN"
+    },
+    {
+      "skillId": "skill_01CtYxiYK53FLET1vFZPgGZ7",
+      "name": "complaint-letter",
+      "description": "Write a firm, effective complaint letter that gets a resolution: facts, impact, the specific remedy wanted, and a deadline, plus a short email version.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T01:42:26.061561Z",
+      "backingPluginId": "plugin_01SjLopbg54rHJiAi4U8SUQN"
+    },
+    {
+      "skillId": "skill_01BgmrjA944AMrTGtKKzDVGH",
+      "name": "benefits-and-support-check",
+      "description": "Use when the user wants to know which government benefits, assistance programs, or community supports they may qualify for (EI, income or housing assistance, health coverage, emergency help) and how to apply.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T01:41:18.103402Z",
+      "backingPluginId": "plugin_016scsqtqGU69mPnbv1ZFZud"
+    },
+    {
+      "skillId": "skill_01ArWGE32EFosGdbQMnpY7bM",
+      "name": "grill-me",
+      "description": "Relentless Socratic interrogation of a plan, build or decision, one question at a time with a recommended answer. Use for 'grill me', 'pressure-test this', 'before I build this'.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T01:43:46.471313Z",
+      "backingPluginId": "plugin_01TBAX2RJTSfdcJtS4MCaimV"
+    },
+    {
+      "skillId": "skill_01XWjvs6Ge5rtYNiERnqz7uD",
+      "name": "bank-fee-refund",
+      "description": "Get a bank fee (overdraft, late, maintenance, ATM, foreign-transaction) waived or refunded: reversibility read, refund script, leverage, prevention, escalation.",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T01:40:55.145496Z",
+      "backingPluginId": "plugin_01S8ckNmK9XzShwjpTKSK5wG"
+    },
+    {
+      "skillId": "skill_015zRy5DfQZ9sUqyHDv9aBH3",
+      "name": "security-compliance-audit",
+      "description": "Run a practical security and compliance audit on a codebase or deployment: SAST, dependency CVEs, secret scanning, container/IaC and TLS checks, a GDPR/PCI-style control checklist, and a severity-ranked findings report. Use for security audits, vulnerability scans, compliance reviews, or incident triage.",
+      "source": "plugin",
+      "updatedAt": "2026-11-24T10:01:42.070335Z",
+      "backingPluginId": "plugin_01Y6arJSURY4usobKZSjxj35"
+    },
+    {
+      "skillId": "skill_017DnKG6sc5mvdLHa7bBPSfq",
+      "name": "readme-generator",
+      "description": "Write or improve a project README.md grounded in the actual repo: tagline, badges, quick start, install, usage, config tables, contributing, license. Use for 'write/improve my README'.",
+      "source": "plugin",
+      "updatedAt": "2026-11-24T03:12:01.603390Z",
+      "backingPluginId": "plugin_019HZqiUFPRjDPrcwTHDi95Z"
+    },
+    {
+      "skillId": "skill_01NejjkH6ygr2j8o8h81LY3y",
+      "name": "github-mobile",
+      "description": "Help someone install, sign in to, and use GitHub Mobile on Android or iOS, including multiple accounts, social login, GHE.com and GitHub Enterprise Server prerequisites, language settings, iOS Universal Links, and leaving the TestFlight preview. Use when the user asks how to do something in the GitHub Mobile app, can't sign in or get notifications on mobile, wants to add or switch accounts, or wants GitHub links to open in Safari instead of the app.",
+      "source": "plugin",
+      "updatedAt": "2026-11-24T10:56:51.241405Z",
+      "backingPluginId": "plugin_01WUgzneLGuvaBL3VemaEZVE"
+    },
+    {
+      "skillId": "skill_01BuczitoQXMKdquPefxoJpV",
+      "name": "skill-builder",
+      "description": "Build, review or fix a skill folder (SKILL.md plus frontmatter) using Anthropic's skill-building guide. Use when asked to create a skill, write a SKILL.md, or debug triggering.",
+      "source": "plugin",
+      "updatedAt": "2026-11-24T10:28:49.321052Z",
+      "backingPluginId": "plugin_01QtgVtKzNEHPUJEpGp4muXr"
+    },
+    {
+      "skillId": "skill_01KycSLrChNQSMdmdxBgmPPp",
+      "name": "cited-research-report",
+      "description": "Use when the user wants a solo, source-checked research report with primary-source citations and a confidence & gaps section, done directly without subagents.",
+      "source": "plugin",
+      "updatedAt": "2026-11-23T06:55:10.445235Z",
+      "backingPluginId": "plugin_01NWzDs8c1Thhf1HCVH5Wasn"
+    },
+    {
+      "skillId": "skill_013km52261MaQDtE91PRkm2Y",
+      "name": "git-commit",
+      "description": "Create a git commit with a Conventional Commits message generated from the diff, with sensible staging. Use when asked to commit changes, create a commit, or '/commit'.",
+      "source": "plugin",
+      "updatedAt": "2026-11-24T03:12:00.428974Z",
+      "backingPluginId": "plugin_01EcoJRzPYiWqPFWgBs9eFY5"
+    },
+    {
+      "skillId": "skill_019GDppUpf9EUX4zw5qZmuHh",
+      "name": "pr-to-green",
+      "description": "Drive a GitHub PR to merge-ready: fix failing CI checks, work through AI review-bot threads (Qodo, CodeRabbit), then verify. Use for 'drive this PR to green' or 'make this merge-ready'.",
+      "source": "plugin",
+      "updatedAt": "2026-11-24T03:11:48.295241Z",
+      "backingPluginId": "plugin_01BqRwXnXMFV2zBgFfnDpQ4o"
+    },
+    {
+      "skillId": "skill_01MAu23vnjkzmdCMReR45u1h",
+      "name": "hackingtool-guide",
+      "description": "Install, configure and use Z4nzu/hackingtool (TUI, --classic REPL, /find, /goal, /config, headless engagements) for authorized security testing.",
+      "source": "plugin",
+      "updatedAt": "2026-11-22T23:02:03.956915Z",
+      "backingPluginId": "plugin_01T3o3VoARpGr9gxHKCkmuwh"
+    },
+    {
+      "skillId": "skill_019UGyh95otwawY73aQsDfHb",
+      "name": "systematic-debugging",
+      "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+      "source": "plugin",
+      "updatedAt": "2026-11-24T01:58:46.116920Z",
+      "backingPluginId": "plugin_01RJXgAbmGx86AaVUvCvD1pK"
+    },
+    {
+      "skillId": "skill_01VS1bWQHQpJMLhYBQPoAXFz",
+      "name": "add-to-my-skills",
+      "description": "Copy a skill built in another repo into this skills catalog, refresh the README and generated manifests, then commit and push. Use when bringing an outside skill into this repository.",
+      "source": "plugin",
+      "updatedAt": "2026-11-22T22:18:54.374965Z",
+      "backingPluginId": "plugin_01LYsfbdyg9Qt2us5U7g8K7p"
+    },
+    {
+      "skillId": "skill_013LkAZZ1eNcqCwbABRW2FcJ",
+      "name": "clang-format-lint",
+      "description": "Set up or customize clang-format linting workflows for Java (or other) projects on GitHub Actions. Use when adding formatting checks with clang-format, or adapting the TheAlgorithms/Java clang-format-lint.yml.",
+      "source": "plugin",
+      "updatedAt": "2026-11-12T09:23:03.216579Z",
+      "backingPluginId": "plugin_01RyC1J8s7sk2FhbBR9FsBi3"
+    },
+    {
+      "skillId": "skill_01Tvt2A2UEvwmBsEUMefuWDn",
+      "name": "lyra-expert-prompts",
+      "description": "Co-design a system prompt for a specialized expert (medical, legal, writing, technical...) to paste into a project's custom instructions. Use when asked to build, write or design an expert prompt.",
+      "source": "plugin",
+      "updatedAt": "2026-11-22T22:11:24.466859Z",
+      "backingPluginId": "plugin_01TrLe6PVHHkBHSVpT1kn4XB"
+    },
+    {
+      "skillId": "skill_01CUE5ACvQJVLbXGSv2W7SB4",
+      "name": "stale-issues-prs",
+      "description": "Set up or customize GitHub Actions workflows that mark and close stale issues and pull requests. Use when adding automatic inactivity cleanup, or adapting the TheAlgorithms/Java stale.yml.",
+      "source": "plugin",
+      "updatedAt": "2026-11-12T09:22:58.587737Z",
+      "backingPluginId": "plugin_01BasxdCiPZea7uVaZpZCiYV"
+    },
+    {
+      "skillId": "skill_016fzT8MKzGnHA1hnMDhiRcb",
+      "name": "close-stale-prs",
+      "description": "Set up or customize a GitHub Actions workflow that automatically closes stale pull requests with failed checks. Use when adding daily PR cleanup, adapting the TheAlgorithms/Java close-failed-prs.yml, or handling inactive PRs with workflow failures.",
+      "source": "plugin",
+      "updatedAt": "2026-11-12T09:22:57.418161Z",
+      "backingPluginId": "plugin_01L93ppygTXFjvayf36Qftpr"
+    },
+    {
+      "skillId": "skill_01XpzjhHFj7wjb8pVzZv3K2z",
+      "name": "lxml-xxe-hardening",
+      "description": "Audit and fix XML external entity (XXE) exposure in Python projects using lxml: check installed version against 6.1.3, upgrade, harden parser settings (resolve_entities, no_network, iterparse), and verify. Use when lxml, XXE, resolve_entities, or untrusted XML parsing comes up.",
+      "source": "plugin",
+      "updatedAt": "2026-11-12T09:47:10.973122Z",
+      "backingPluginId": "plugin_01DrGHkCgw4DPzX1cnHT3CyW"
+    },
+    {
+      "skillId": "docs",
+      "name": "docs",
+      "description": "docs (editable docs people share and comment on; the default for any document, named as a doc or not: a document, report, proposal, resume, cover letter, letter, contract, policy, form, template, worksheet, essay, handbook, guide, how-to, cheat sheet, SOP or other writing to keep, share, collaborate on, send, submit, print or sign; a doc exports to Word, PDF, Markdown or Google Docs, so needing a file to send, attach, upload, submit or print is no reason to pick Word, and a file nobody asked for is a doc, not Word; a plan, comparison, summary or notes asked in chat stays in chat; a pasted claude.ai artifact link may be a doc: check with docs tools first; Word or another file format named, tracked changes wanted, or a .docx to change or use as a template → that format's skill): making one → if no docs-connector instructions are in context, call its `guide` (topic.instructions) first; then create the doc (headings only, no body) before any search, file read or plan, even with files attached.",
+      "source": "anthropic-example",
+      "updatedAt": "2026-09-30T00:33:27.599727Z"
+    },
+    {
+      "skillId": "google-workspace",
+      "name": "google-workspace",
+      "description": "Read this before the first Google Drive, Docs, Sheets or Slides connector call whenever the task creates or changes a Google file. Use this skill whenever the user wants to create or change a Google Doc, Sheet or Slides file in their Google Drive. Triggers include: a request that names Google Docs, Sheets, Slides or Drive and asks to make, edit, format, copy, rename, move or trash a file; a docs.google.com link with a request to change that file, even a one-line fix or suggested edits; and any follow-up change to a Google file from earlier in the chat, even \"change it\" or \"add a tab\". Includes helper scripts for document positions, cell ranges and slide layout. However, if the user asks for a doc, deck or spreadsheet without naming Google, or gives a Google file only as source material for something new, use Claude's own output type instead. Do NOT use for read-only questions about a Google file, or for Word, Excel, PowerPoint or PDF files.",
+      "source": "anthropic-example",
+      "updatedAt": "2026-11-20T22:00:23.060935Z"
+    },
+    {
+      "skillId": "computer-use",
+      "name": "computer-use",
+      "description": "Read this skill before the first step of any request to do something in an app on the person's own computer (Notes, Finder, System Settings, any desktop app), to look at their screen, or for \"computer use\". Computer use (desktop control) lets Claude take screenshots of the person's desktop and control it with clicks, typing and scrolling through the Claude desktop app; its tools are named mcp__computer-use__* when the session runs in the desktop app and mcp__remote-devices__computer_* when a cloud session is linked to the person's computer; before computer use is turned on for a conversation there may be no such tools, only an enable__mcp__remote-devices__computer tool, which turns it on. It covers turning it on, picking the right tool, the access flow, and the safety rules for tiered apps, links and financial actions. It is not for websites, which go through Claude in Chrome or the built-in browser and their own skills.",
+      "source": "anthropic-example",
+      "updatedAt": "2026-11-18T01:00:20.268412Z"
+    },
+    {
+      "skillId": "chrome-browser",
+      "name": "chrome-browser",
+      "description": "Read this skill before the first step that uses Claude in Chrome, the browser extension whose tools are named mcp__claude-in-chrome__* (also called Chrome, the browser extension, or the external browser) and which acts in the person's real Chrome with their own sign-ins; before those tools are turned on there may be a single enable__mcp__claude-in-chrome tool instead. It covers loading the tools in one ToolSearch call, checking the person's open tabs and working in a new tab, site permissions, GIF recordings, console logs, dialogs to avoid, and when to stop and ask. It is not for the built-in browser (mcp__Claude_Browser__* or mcp__remote-devices__Claude_Browser__* tools), which has its own skill, and it does not decide which browser to use.",
+      "source": "anthropic-example",
+      "updatedAt": "2026-09-18T21:09:50.227858Z"
+    },
+    {
+      "skillId": "built-in-browser",
+      "name": "built-in-browser",
+      "description": "Read this skill before the first step that uses the built-in browser, the browser pane inside the Claude desktop app (also called the in-app browser, the browser pane, Claude's browser, or \"your own browser\"), whose tools are named mcp__Claude_Browser__* when the session runs in the desktop app and mcp__remote-devices__Claude_Browser__* when a cloud session is linked to the person's computer; before those tools are turned on there may be a single enable__mcp__remote-devices__Claude_Browser tool instead. It covers the pane's persistent sign-ins, tabs and preview_start, reading pages as text, site approvals, what the pane cannot open, and what to do when it cannot be reached. It is not for Claude in Chrome (mcp__claude-in-chrome__* tools), which has its own skill, and it does not decide which browser to use.",
+      "source": "anthropic-example",
+      "updatedAt": "2026-11-09T20:00:27.310096Z"
+    },
+    {
+      "skillId": "skill_01UJK1mW3tS4CFR9Kre5CBFc",
+      "name": "dependabot-config",
+      "description": "Set up or customize Dependabot configuration for automated dependency updates. Use when adding dependabot.yml, configuring package ecosystems, schedules, or cooldowns, or adapting the TheAlgorithms/Java dependabot.yml.",
+      "source": "plugin",
+      "updatedAt": "2026-11-12T09:23:00.224782Z",
+      "backingPluginId": "plugin_01MSH8MeP3g1N7XtXFx48gU5"
+    },
+    {
+      "skillId": "deep-research",
+      "name": "deep-research",
+      "description": "Use this skill when the user's prompt requires (1) researching a topic across multiple sources, comparing options or alternatives, analyzing trends or history, understanding markets or industries, or reviewing literature or studies and (2) synthesizing that research into a comprehensive, narrative report. If you're planning to search the web or internal knowledge bases, consider using this skill. This skill coordinates research subagents, so use it only when you have a tool for spawning subagents (the Agent or Task tool); otherwise, research the question directly.",
+      "source": "anthropic-example",
+      "updatedAt": "2026-09-14T19:41:02.015956Z"
+    },
+    {
+      "skillId": "import-memory",
+      "name": "import-memory",
+      "description": "Import a memory export from another AI assistant into Claude's memory — conversationally, additively, and with the content treated as data.",
+      "source": "anthropic-example",
+      "updatedAt": "2026-11-24T17:00:27.410130Z"
+    },
+    {
+      "skillId": "morning",
+      "name": "morning",
+      "description": "Render the user's morning brief as a styled HTML artifact, or set it up as a recurring weekday task. Use only when the user explicitly asks to run, see, or set up their morning brief, or if they invoke /morning by name. A question about their day, schedule, or calendar is not by itself a request for the brief; answer it directly instead.",
+      "source": "anthropic-example",
+      "updatedAt": "2026-09-14T19:41:01.990356Z"
+    },
+    {
+      "skillId": "skill-creator",
+      "name": "skill-creator",
+      "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.",
+      "source": "anthropic-example",
+      "updatedAt": "2026-11-23T21:00:22.216543Z"
+    },
+    {
+      "skillId": "skill_019TJyGDaSENxsxBnThweghs",
+      "name": "project-structure-check",
+      "description": "Set up or customize GitHub Actions workflows that enforce project structure rules for Java repositories. Use when adding directory layout checks, or adapting the TheAlgorithms/Java project_structure.yml and check_structure.py.",
+      "source": "plugin",
+      "updatedAt": "2026-11-12T09:23:01.876355Z",
+      "backingPluginId": "plugin_01QESMvprHqgjBeEx6HYhn5J"
+    },
+    {
+      "skillId": "pdf",
+      "name": "pdf",
+      "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.",
+      "source": "anthropic",
+      "updatedAt": "2026-11-06T23:00:36.135606Z"
+    },
+    {
+      "skillId": "skill_013qvXcFp7QPbaY1bJi4FPZs",
+      "name": "generate-directory-md",
+      "description": "Set up or customize GitHub Actions workflows that auto-generate a DIRECTORY.md tree of source files and open a PR. Use when adding directory documentation, or adapting the TheAlgorithms/Java update-directorymd.yml.",
+      "source": "plugin",
+      "updatedAt": "2026-11-12T09:22:49.649120Z",
+      "backingPluginId": "plugin_01HgL7AggzXKAwWbZUqDEDvt"
+    },
+    {
+      "skillId": "skill_01N479fkLqtWnYh56Aa9Cjqd",
+      "name": "github-issue-forms",
+      "description": "Set up or customize GitHub issue form templates (YAML). Use when adding bug reports, feature requests, or other structured issue forms, or adapting the TheAlgorithms/Java bug_report.yml.",
+      "source": "plugin",
+      "updatedAt": "2026-11-12T09:22:48.336524Z",
+      "backingPluginId": "plugin_01GPiqzcygahKiUJeyQ6BSHT"
+    },
+    {
+      "skillId": "skill_014nANyJLJ281ouVWYDqcskz",
+      "name": "java-audio-filters",
+      "description": "Reference implementations of audio filters in Java. Use when working with EMA or IIR filters, adapting TheAlgorithms/Java audiofilters, or reviewing smoothing/filter code.",
+      "source": "plugin",
+      "updatedAt": "2026-11-12T09:22:47.028043Z",
+      "backingPluginId": "plugin_01P1oivuxBD3NfPr9NmHSKLr"
+    },
+    {
+      "skillId": "skill_01M8PHz4ZWxn6w1SS6DmhFyt",
+      "name": "java-algorithms",
+      "description": "Reference Java algorithm implementations from TheAlgorithms/Java. Use when looking up, reviewing, or adapting algorithms such as backtracking path finding, divide-and-conquer (closest pair, Strassen, etc.), ciphers, sorts, graphs, or other educational Java code.",
+      "source": "plugin",
+      "updatedAt": "2026-11-12T09:22:45.765732Z",
+      "backingPluginId": "plugin_01Qtj7hY9ShewehuvB1wfPTx"
+    },
+    {
+      "skillId": "skill_014NAG1zbo8VF8iAsjnezz2x",
+      "name": "java-algorithms-reference",
+      "description": "Catalog of educational Java algorithm implementations in TheAlgorithms/Java (backtracking, bit manipulation, ciphers, compression, conversions, data structures, graphs, ML, sorts, strings, audio filters, etc.). Use to look up, review, or adapt one.",
+      "source": "plugin",
+      "updatedAt": "2026-11-12T09:15:50.836475Z",
+      "backingPluginId": "plugin_0118iAEEVXbCtLhqPkpzsQKt"
+    },
+    {
+      "skillId": "skill_0118VkKn1P8AA1mNxYEtHDAs",
+      "name": "weekly-review",
+      "description": "Turn the week's calendar and inbox into a review (proposed wins, open loops) and a plan for the week ahead (3-5 priorities, risks, calendar sanity check).",
+      "source": "plugin",
+      "updatedAt": "2026-11-26T01:51:18.517114Z",
+      "backingPluginId": "plugin_017bE6NvEXxiTixNrj433YsX"
+    },
+    {
+      "skillId": "skill_01ULrEueodFRqhUAV6Ey19SW",
+      "name": "infer-static-analysis",
+      "description": "Set up or customize Infer static analysis workflows for Java projects on GitHub Actions. Use when adding Facebook Infer checks, or adapting the TheAlgorithms/Java infer.yml.",
+      "source": "plugin",
+      "updatedAt": "2026-11-12T09:19:06.185669Z",
+      "backingPluginId": "plugin_01LtDCUySq7vZnVFDVCfj8cQ"
+    },
+    {
+      "skillId": "skill_01P476MAfW2QbfdBwSrRYg3X",
+      "name": "java-maven-ci",
+      "description": "Set up or customize Maven CI workflows for Java projects on GitHub Actions. Use when adding build, test, coverage, or static analysis (Checkstyle, SpotBugs, PMD) jobs, or adapting the TheAlgorithms/Java build.yml.",
+      "source": "plugin",
+      "updatedAt": "2026-11-12T09:18:59.144941Z",
+      "backingPluginId": "plugin_01Hcdx4E5CKfmQHtuABxvvUM"
+    },
+    {
+      "skillId": "skill_01WPTag5rtdjWUs8oFWybrcM",
+      "name": "github-repo-automation",
+      "description": "Set up GitHub repo housekeeping: stale issue/PR cleanup, auto-closing failed PRs, Dependabot config, auto-generated DIRECTORY.md, and YAML issue forms, modeled on TheAlgorithms/Java.",
+      "source": "plugin",
+      "updatedAt": "2026-11-12T09:15:46.927884Z",
+      "backingPluginId": "plugin_01UJSsjc1hCqVKzfN5Wu76nL"
+    },
+    {
+      "skillId": "skill_01KhAgY2YBPceoWdBm7wm3nf",
+      "name": "codeql-java",
+      "description": "Set up or customize CodeQL security scanning workflows for Java and Kotlin projects. Use when adding CodeQL analysis, reviewing GitHub Actions code scanning configs, or adapting the TheAlgorithms/Java CodeQL workflow.",
+      "source": "plugin",
+      "updatedAt": "2026-11-12T09:19:02.126247Z",
+      "backingPluginId": "plugin_017L5N7WmcrETwPtkSYcjmN9"
+    },
+    {
+      "skillId": "skill_01NkBL3JyxjLVE3p6M5QSjCF",
+      "name": "csv-analyzer",
+      "description": "Analyze, clean, and chart CSV files: top N by a column, missing values, labeled charts. Use when the user refers to a .csv or .tsv file or CSV data by name or path.",
+      "source": "plugin",
+      "updatedAt": "2026-11-03T12:32:02.036286Z",
+      "backingPluginId": "plugin_01FYaRZCksWDPj1a5dN1PXPL"
+    },
+    {
+      "skillId": "skill_012XMN1zoFSrofD1LiiY9cg7",
+      "name": "java-ci-quality-workflows",
+      "description": "Set up GitHub Actions CI and code-quality checks for Java/Maven repos (build+test+coverage, CodeQL, Infer, clang-format lint, project-structure enforcement), modeled on TheAlgorithms/Java.",
+      "source": "plugin",
+      "updatedAt": "2026-11-12T09:15:45.447261Z",
+      "backingPluginId": "plugin_01J1A1g6UoCdyPZqaMS8aBQL"
+    },
+    {
+      "skillId": "xlsx",
+      "name": "xlsx",
+      "description": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, computing formulas, formatting, charting, cleaning messy data); create a new spreadsheet from scratch or from other data sources; or convert between tabular file formats. Trigger especially when the user references a spreadsheet file by name or path — even casually (like \"the xlsx in my downloads\") — and wants something done to it or produced from it. Also trigger for cleaning or restructuring messy tabular data files (malformed rows, misplaced headers, junk data) into proper spreadsheets. The deliverable must be a spreadsheet file. Do NOT trigger when the primary deliverable is a Word document, HTML report, standalone Python script, database pipeline, or Google Sheets API integration, even if tabular data is involved.",
+      "source": "anthropic",
+      "updatedAt": "2026-11-27T19:00:24.403919Z"
+    },
+    {
+      "skillId": "pptx",
+      "name": "pptx",
+      "description": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations as PowerPoint (.pptx) files; reading, parsing, or extracting text from any .pptx or .potx file (even if the extracted content will be used elsewhere, like in an email, summary, or creating a different type of slide deck); editing, modifying, or updating existing presentations; combining or splitting slide files; working with templates (.potx), layouts, speaker notes, or comments. Trigger whenever the user asks for a PowerPoint or .pptx file, or references a .pptx or .potx filename, regardless of what they plan to do with the content afterward. However, when the user asks for a deck, slides, a slide deck, or a presentation without naming a file format, default to using a dedicated slide-deck artifact type or a separate slides skill if this session offers one; otherwise, use this skill.",
+      "source": "anthropic",
+      "updatedAt": "2026-11-27T19:00:24.403919Z"
+    },
+    {
+      "skillId": "docx",
+      "name": "docx",
+      "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx) or Word templates (.dotx). Triggers include: any mention of Microsoft Word Documents, such as 'Word doc', 'word document', '.docx', '.dotx', 'microsoft doc'. Also use when extracting or reorganizing content from .docx or .dotx files, inserting or replacing images in documents, find-and-replace in Word files, working with tracked changes or comments, or converting content into a polished Word document. If the user asks for a deliverable as a Word or .docx file (to download, email or print), use this skill. However, if they ask for a document, page, report, memo, or notes WITHOUT naming a file format and the session offers Claude's own dedicated document or page skill or connector, use that instead, even if they will email or print it. Do NOT use for PDFs, spreadsheets, Google Docs, or coding unrelated to document generation.",
+      "source": "anthropic",
+      "updatedAt": "2026-11-27T19:00:24.403919Z"
+    }
+  ]
+}
